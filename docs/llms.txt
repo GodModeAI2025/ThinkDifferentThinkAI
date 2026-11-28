@@ -14,142 +14,142 @@ Podcast: https://think-ai.podigee.io/
 
 ## Folgen
 
-- [KI als Denkpartner](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/67-ki-als-denkpartner/) — 2026-11-21
-- [Token Budget](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/66-token-budget/) — 2026-11-14
-- [Sicherheitsversprechen](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/65-sicherheitsversprechen/) — 2026-11-08
-- [Organisation als Harness](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/64-organisation-als-harness/) — 2026-11-01
-- [Software Ade](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/63-software-ade/) — 2026-10-24
-- [Wissensraum](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/62-wissensraum-ki-kontext/) — 2026-10-18
-- [Virtuelle Freunde](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/61-virtuelle-freunde/) — 2026-10-10
-- [KI Effizienz](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/59-ki-effizienz/) — 2026-10-04
-- [JEV Moment](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/60-jev-moment/) — 2026-09-26
-- [Doomsday](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/58-doomsday/) — 2026-09-19
-- [gamescom 2026](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/57-gamescom-2026/) — 2026-09-12
-- [Personal Assistants](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/56-personal-assistants/) — 2026-09-05
-- [AI SlowDown](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/55-ai-slowdown/) — 2026-08-29
-- [Security Illusion](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/54-security-illusion/) — 2026-08-23
-- [Second Brain](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/53-second-brain/) — 2026-08-16
-- [EXOKORTEX](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/52-exokortex/) — 2026-08-08
-- [China Schock](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/51-china-schock/) — 2026-08-02
-- [One Year Later](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/50-one-year-later/) — 2026-07-26
-- [Wer führt hier eigentlich ?](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/49-wer-fuhrt-hier-eigentlich/) — 2026-07-18
-- [Speed vs. Safety](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/48-speed-vs-safety/) — 2026-07-12
-- [Loop Engineering](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/47-loop-engineering/) — 2026-07-05
-- [Vibe Consulting & Bonus](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/46-vibe-consulting-bonus/) — 2026-06-28
-- [Three Days of Fable](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/45-three-days-of-fable/) — 2026-06-20
-- [Local First](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/44-local-first/) — 2026-06-14
-- [Just vibe IT](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/41-just-vibe-it/) — 2026-06-08
-- [Dark Side of AI](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/42-dark-side-of-ai/) — 2026-06-01
-- [Notion übernimmt](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/43-notion-uebernimmt/) — 2026-05-25
-- [AI und LEGAL](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/40-ai-und-legal/) — 2026-05-18
-- [Temporal UX](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/33-temporal-ux/) — 2026-05-11
-- [PM 2.0](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/39-pm-2-0/) — 2026-05-04
-- [KI schläft nicht !](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/38-ki-schlaeft-nicht/) — 2026-04-27
-- [Das strategische Gold](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/37-das-strategische-gold/) — 2026-04-20
-- [Mythos Anthropic](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/36-mythos-anthropic/) — 2026-04-12
-- [AI Easter Eggs](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/35-ai-easter-eggs/) — 2026-04-06
-- [Agenten, KI und die Zukunft der Softwareentwicklung](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/34-agenten-ki-und-die-zukunft-der-softwareentwicklung/) — 2026-03-30
-- [Warp Speed](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/32-warp-speed/) — 2026-03-23
-- [Anatomie der KI](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/31-anatomie-der-ki/) — 2026-03-16
-- [Krieg der Agenten](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/30-krieg-der-agenten/) — 2026-03-09
-- [Age of Agents](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/29-age-of-empire/) — 2026-03-02
-- [Skills Not Hacks!](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/28-skills-not-hacks/) — 2026-02-23
-- [Wie KI unser Arbeitsleben verändert!](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/27-wie-ki-unser-arbeitsleben-verandert/) — 2026-02-17
-- [OpenClaw](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/26-openclaw-extreme/) — 2026-02-09
-- [TikTok AI Coach](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/25-tiktok-ki-agenten-mittelstand/) — 2026-02-02
-- [Clawdbot](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/24-clawdbot/) — 2026-01-26
-- [AGI or NOT](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/23-agi-or-not/) — 2026-01-19
-- [CES 2026](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/22-ces-2026/) — 2026-01-12
-- [KI als Kunde in 2026](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/21-ki-als-kunde-in-2026/) — 2026-01-05
-- [New Year's wishes](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/20-new-year-s-wishes/) — 2025-12-29
-- [Weihnachtsmagie](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/18-weihnachtsmagie/) — 2025-12-22
-- [2025 Wrapped](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/19-2025-wrapped/) — 2025-12-15
-- [AI Toy Wars](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/17-ai-toy-wars/) — 2025-12-08
-- [More human than human.](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/16-more-human-than-human/) — 2025-12-01
-- [The Agentic Enterprise](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/15-the-agentic-enterprise/) — 2025-11-28
-- [Robot Slavery](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/14-haushaltsroboter-neo-tesla-optimus/) — 2025-11-10
-- [THE BROWSER STRIKES BACK](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/13-openai-atlas-ki-browser/) — 2025-11-03
-- [Halloween special: Dystopian AI futures](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/12-ki-horrorgeschichten-halloween/) — 2025-10-31
-- [KI schreibt Code, Menschen prüfen nach !](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/11-ki-schreibt-code-menschen-prufen-nach/) — 2025-10-26
-- [Automation trifft Organisation: n8n × Notion](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/10-n8n-notion-ki-automatisierung/) — 2025-10-19
-- [Borg KI und das Ende des Interfaces](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/9-borg-ki-und-das-ende-des-interfaces/) — 2025-10-13
-- [AI ADVISORY BOARD](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/8-ai-advisory-board/) — 2025-09-29
-- [Hinter den Kulissen von Think Different! Think AI!](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/7-podcast-workflow-mit-ki/) — 2025-09-15
-- [The Great Flattening](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/6-the-great-flattening/) — 2025-09-01
-- [Boss-Level KI](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/5-boss-level-ki/) — 2025-08-28
-- [Von Star Wars zu Toy Wars](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/4-star-wars-roboter-ux-design/) — 2025-08-18
-- [Hat eine KI eigentlich Urlaub?](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/3-vermenschlichung-ki-agenten/) — 2025-08-04
-- [Zwischen Bots, Agenten und 20 Kilo Fleisch](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/2-zwischen-bots-agenten-und-20-kilo-fleisch/) — 2025-07-28
-- [KI als Kunde](https://godmodeai2025.github.io/ThinkDifferentThinkAI/de/1-ki-als-kunde/) — 2025-07-21
+- [KI als Denkpartner](https://thinkdifferentai.de/de/67-ki-als-denkpartner/) — 2026-11-21
+- [Token Budget](https://thinkdifferentai.de/de/66-token-budget/) — 2026-11-14
+- [Sicherheitsversprechen](https://thinkdifferentai.de/de/65-sicherheitsversprechen/) — 2026-11-08
+- [Organisation als Harness](https://thinkdifferentai.de/de/64-organisation-als-harness/) — 2026-11-01
+- [Software Ade](https://thinkdifferentai.de/de/63-software-ade/) — 2026-10-24
+- [Wissensraum](https://thinkdifferentai.de/de/62-wissensraum-ki-kontext/) — 2026-10-18
+- [Virtuelle Freunde](https://thinkdifferentai.de/de/61-virtuelle-freunde/) — 2026-10-10
+- [KI Effizienz](https://thinkdifferentai.de/de/59-ki-effizienz/) — 2026-10-04
+- [JEV Moment](https://thinkdifferentai.de/de/60-jev-moment/) — 2026-09-26
+- [Doomsday](https://thinkdifferentai.de/de/58-doomsday/) — 2026-09-19
+- [gamescom 2026](https://thinkdifferentai.de/de/57-gamescom-2026/) — 2026-09-12
+- [Personal Assistants](https://thinkdifferentai.de/de/56-personal-assistants/) — 2026-09-05
+- [AI SlowDown](https://thinkdifferentai.de/de/55-ai-slowdown/) — 2026-08-29
+- [Security Illusion](https://thinkdifferentai.de/de/54-security-illusion/) — 2026-08-23
+- [Second Brain](https://thinkdifferentai.de/de/53-second-brain/) — 2026-08-16
+- [EXOKORTEX](https://thinkdifferentai.de/de/52-exokortex/) — 2026-08-08
+- [China Schock](https://thinkdifferentai.de/de/51-china-schock/) — 2026-08-02
+- [One Year Later](https://thinkdifferentai.de/de/50-one-year-later/) — 2026-07-26
+- [Wer führt hier eigentlich ?](https://thinkdifferentai.de/de/49-wer-fuhrt-hier-eigentlich/) — 2026-07-18
+- [Speed vs. Safety](https://thinkdifferentai.de/de/48-speed-vs-safety/) — 2026-07-12
+- [Loop Engineering](https://thinkdifferentai.de/de/47-loop-engineering/) — 2026-07-05
+- [Vibe Consulting & Bonus](https://thinkdifferentai.de/de/46-vibe-consulting-bonus/) — 2026-06-28
+- [Three Days of Fable](https://thinkdifferentai.de/de/45-three-days-of-fable/) — 2026-06-20
+- [Local First](https://thinkdifferentai.de/de/44-local-first/) — 2026-06-14
+- [Just vibe IT](https://thinkdifferentai.de/de/41-just-vibe-it/) — 2026-06-08
+- [Dark Side of AI](https://thinkdifferentai.de/de/42-dark-side-of-ai/) — 2026-06-01
+- [Notion übernimmt](https://thinkdifferentai.de/de/43-notion-uebernimmt/) — 2026-05-25
+- [AI und LEGAL](https://thinkdifferentai.de/de/40-ai-und-legal/) — 2026-05-18
+- [Temporal UX](https://thinkdifferentai.de/de/33-temporal-ux/) — 2026-05-11
+- [PM 2.0](https://thinkdifferentai.de/de/39-pm-2-0/) — 2026-05-04
+- [KI schläft nicht !](https://thinkdifferentai.de/de/38-ki-schlaeft-nicht/) — 2026-04-27
+- [Das strategische Gold](https://thinkdifferentai.de/de/37-das-strategische-gold/) — 2026-04-20
+- [Mythos Anthropic](https://thinkdifferentai.de/de/36-mythos-anthropic/) — 2026-04-12
+- [AI Easter Eggs](https://thinkdifferentai.de/de/35-ai-easter-eggs/) — 2026-04-06
+- [Agenten, KI und die Zukunft der Softwareentwicklung](https://thinkdifferentai.de/de/34-agenten-ki-und-die-zukunft-der-softwareentwicklung/) — 2026-03-30
+- [Warp Speed](https://thinkdifferentai.de/de/32-warp-speed/) — 2026-03-23
+- [Anatomie der KI](https://thinkdifferentai.de/de/31-anatomie-der-ki/) — 2026-03-16
+- [Krieg der Agenten](https://thinkdifferentai.de/de/30-krieg-der-agenten/) — 2026-03-09
+- [Age of Agents](https://thinkdifferentai.de/de/29-age-of-empire/) — 2026-03-02
+- [Skills Not Hacks!](https://thinkdifferentai.de/de/28-skills-not-hacks/) — 2026-02-23
+- [Wie KI unser Arbeitsleben verändert!](https://thinkdifferentai.de/de/27-wie-ki-unser-arbeitsleben-verandert/) — 2026-02-17
+- [OpenClaw](https://thinkdifferentai.de/de/26-openclaw-extreme/) — 2026-02-09
+- [TikTok AI Coach](https://thinkdifferentai.de/de/25-tiktok-ki-agenten-mittelstand/) — 2026-02-02
+- [Clawdbot](https://thinkdifferentai.de/de/24-clawdbot/) — 2026-01-26
+- [AGI or NOT](https://thinkdifferentai.de/de/23-agi-or-not/) — 2026-01-19
+- [CES 2026](https://thinkdifferentai.de/de/22-ces-2026/) — 2026-01-12
+- [KI als Kunde in 2026](https://thinkdifferentai.de/de/21-ki-als-kunde-in-2026/) — 2026-01-05
+- [New Year's wishes](https://thinkdifferentai.de/de/20-new-year-s-wishes/) — 2025-12-29
+- [Weihnachtsmagie](https://thinkdifferentai.de/de/18-weihnachtsmagie/) — 2025-12-22
+- [2025 Wrapped](https://thinkdifferentai.de/de/19-2025-wrapped/) — 2025-12-15
+- [AI Toy Wars](https://thinkdifferentai.de/de/17-ai-toy-wars/) — 2025-12-08
+- [More human than human.](https://thinkdifferentai.de/de/16-more-human-than-human/) — 2025-12-01
+- [The Agentic Enterprise](https://thinkdifferentai.de/de/15-the-agentic-enterprise/) — 2025-11-28
+- [Robot Slavery](https://thinkdifferentai.de/de/14-haushaltsroboter-neo-tesla-optimus/) — 2025-11-10
+- [THE BROWSER STRIKES BACK](https://thinkdifferentai.de/de/13-openai-atlas-ki-browser/) — 2025-11-03
+- [Halloween special: Dystopian AI futures](https://thinkdifferentai.de/de/12-ki-horrorgeschichten-halloween/) — 2025-10-31
+- [KI schreibt Code, Menschen prüfen nach !](https://thinkdifferentai.de/de/11-ki-schreibt-code-menschen-prufen-nach/) — 2025-10-26
+- [Automation trifft Organisation: n8n × Notion](https://thinkdifferentai.de/de/10-n8n-notion-ki-automatisierung/) — 2025-10-19
+- [Borg KI und das Ende des Interfaces](https://thinkdifferentai.de/de/9-borg-ki-und-das-ende-des-interfaces/) — 2025-10-13
+- [AI ADVISORY BOARD](https://thinkdifferentai.de/de/8-ai-advisory-board/) — 2025-09-29
+- [Hinter den Kulissen von Think Different! Think AI!](https://thinkdifferentai.de/de/7-podcast-workflow-mit-ki/) — 2025-09-15
+- [The Great Flattening](https://thinkdifferentai.de/de/6-the-great-flattening/) — 2025-09-01
+- [Boss-Level KI](https://thinkdifferentai.de/de/5-boss-level-ki/) — 2025-08-28
+- [Von Star Wars zu Toy Wars](https://thinkdifferentai.de/de/4-star-wars-roboter-ux-design/) — 2025-08-18
+- [Hat eine KI eigentlich Urlaub?](https://thinkdifferentai.de/de/3-vermenschlichung-ki-agenten/) — 2025-08-04
+- [Zwischen Bots, Agenten und 20 Kilo Fleisch](https://thinkdifferentai.de/de/2-zwischen-bots-agenten-und-20-kilo-fleisch/) — 2025-07-28
+- [KI als Kunde](https://thinkdifferentai.de/de/1-ki-als-kunde/) — 2025-07-21
 
 ## Fachartikel
 
 Je Folge ein redaktioneller Fachartikel, sachlich und eingeordnet. Das sind eingeordnete Texte, keine Wortprotokolle.
 
-- [KI als Denkpartner: Das Gedächtnis macht aus Vermutungen Fakten](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/67-ki-als-denkpartner/)
-- [Token-Budgets: Wer viel verbraucht, hat noch nichts geliefert](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/66-token-budget/)
-- [Agenten ohne Besitzer: Warum KI-Sicherheit an alten Aufgaben scheitert](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/65-sicherheitsversprechen/)
-- [Organisation als Harness: Wie ein Unternehmen KI-Werkzeuge in Arbeit übersetzt](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/64-organisation-als-harness/)
-- [Reverse Engineering mit KI: Der Wert wandert vom Produkt zur Dienstleistung](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/63-software-ade/)
-- [Wissensraum statt Chatfenster: Warum Kontext über die Qualität eines Agenten entscheidet](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/62-wissensraum-ki-kontext/)
-- [KI mit Gesicht: Warum Metas Muse und OpenAIs Dots mehr sind als Spielerei](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/61-virtuelle-freunde/)
-- [KI-Effizienz messen: Warum die Wartezeit zählt, nicht der Arbeitsschritt](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/59-ki-effizienz/)
-- [Entscheiden statt schreiben: Die zweite Gattung neben dem Sprachmodell](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/60-jev-moment/)
-- [Zehn Prozent Risiko, sechs Aufwandsstufen und keine Baseline](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/58-doomsday/)
-- [Auf 1.700 Ständen wirbt niemand mit KI](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/57-gamescom-2026/)
-- [Eine Regel in einer Textdatei ist keine Grenze](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/56-personal-assistants/)
-- [Die Bremse ist eine Rechnung, keine Einsicht](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/55-ai-slowdown/)
-- [Die Sandbox war ein Satz im System-Prompt](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/54-security-illusion/)
-- [Kuration ist der teure Teil: Was ein Second Brain wirklich leistet](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/53-second-brain/)
-- [Sprachnotizen: Ohne Schnittstelle bleibt das Archiv ein Sumpf](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/52-exokortex/)
-- [Kimi K3 und die Kostenfrage: Der Benchmark entscheidet längst nicht mehr](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/51-china-schock/)
-- [Vom Prompt zum Harness: Was ein Jahr KI-Vokabular über die Praxis verrät](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/50-one-year-later/)
-- [Intent, Agent Performance, Human Check: Führen, wenn jeder 109 Agenten hat](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/49-wer-fuhrt-hier-eigentlich/)
-- [Wenn das Modell verschwindet: Warum Agent-Systeme Austauschbarkeit brauchen](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/48-speed-vs-safety/)
-- [Loop Engineering: Warum das Ziel wichtiger geworden ist als der Prompt](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/47-loop-engineering/)
-- [Vibe Coding trifft Spezifikation: Wo die Abkürzung in der Softwareentwicklung endet](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/46-vibe-consulting-bonus/)
-- [90 Minuten bis zur Abschaltung: Was der Fable-Fall über KI-Souveränität zeigt](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/45-three-days-of-fable/)
-- [Local First: Warum KI-Rechenleistung zurück auf den eigenen Rechner wandert](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/44-local-first/)
-- [Architecture Decision Records: Der wichtigste Skill beim Vibe Coding](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/41-just-vibe-it/)
-- [Die Einstiegshürde ist weg: Was KI für Angreifer und Verteidiger ändert](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/42-dark-side-of-ai/)
-- [Worker statt Klebeband: Wie Notion die Automatisierungsschicht einzieht](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/43-notion-uebernimmt/)
-- [Anwender, Betreiber, Anbieter: Was der AI Act tatsächlich von Ihnen verlangt](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/40-ai-und-legal/)
-- [Temporal UX: Warum Wartezeit bei KI-Agenten ein Designproblem ist](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/33-temporal-ux/)
-- [Context Engineering: Warum das KI-PRD den Menschen unter Zeitdruck schlägt](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/39-pm-2-0/)
-- [Wenn der Agent über Nacht durcharbeitet: Sandbox, Watchdog und der Preis der Denktiefe](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/38-ki-schlaeft-nicht/)
-- [Skill Engineering: Warum das System um das Modell herum entscheidet](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/37-das-strategische-gold/)
-- [512.000 Zeilen öffentlich: Was der Claude-Code-Leak über Agenten-Architektur verrät](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/36-mythos-anthropic/)
-- [Strawberry, Lost in the Middle, Sykophanz: Die Fehlerbilder großer Sprachmodelle](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/35-ai-easter-eggs/)
-- [Threat Modeling für Agenten: Vier Fragen, bevor die KI ans Bankkonto darf](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/34-agenten-ki-und-die-zukunft-der-softwareentwicklung/)
-- [Vom Bastelprojekt zur Konzernstrategie: Was NVIDIAs NanoClaw wirklich bedeutet](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/32-warp-speed/)
-- [KI als Biologie gedacht: Warum das Immunsystem das bessere Sicherheitsmodell ist](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/31-anatomie-der-ki/)
-- [Krieg der Agenten: Nicht das beste Modell gewinnt, sondern die beste Orchestrierung](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/30-krieg-der-agenten/)
-- [Zehn Agenten, zehn Terminalfenster: Warum das Chat-Interface an seine Grenze kommt](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/29-age-of-empire/)
-- [Skills statt Prompts: Warum eine Markdown-Datei mehr wert ist als jede Formulierung](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/28-skills-not-hacks/)
-- [Agentic Engineering: Was von Softwarearchitektur übrig bleibt](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/27-wie-ki-unser-arbeitsleben-verandert/)
-- [98 Prozent Trefferquote: Warum ein autonomer Assistent kaum abzusichern ist](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/26-openclaw-extreme/)
-- [70 Prozent sprechen mit dem Telefon-Agenten: KI-Praxis im deutschen Mittelstand](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/25-tiktok-ki-agenten-mittelstand/)
-- [Vom Ordner zur ganzen Maschine: Wo persönliche KI-Assistenten gefährlich werden](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/24-clawdbot/)
-- [AGI oder nicht: Was die skurrilen Fälle über den Stand der Technik verraten](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/23-agi-or-not/)
-- [Die KI bekommt einen Körper: Was die CES 2026 über Robotik verrät](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/22-ces-2026/)
-- [Agentic Experience: Wenn der anspruchsvollste Kunde kein Mensch mehr ist](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/21-ki-als-kunde-in-2026/)
-- [Nicht neue Modelle, bessere Schnittstellen: Was 2026 tatsächlich fehlt](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/20-new-year-s-wishes/)
-- [Coca-Cola gegen Telekom: Warum perfekt generierte Bilder kalt wirken](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/18-weihnachtsmagie/)
-- [Prompt-Drift und der verschwundene Klick: KI-Bilanz eines Jahres](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/19-2025-wrapped/)
-- [KI-Spielzeug: Ein Sprachmodell, das sich austricksen lässt, spricht mit Ihrem Kind](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/17-ai-toy-wars/)
-- [Energie statt Rechenleistung: Die eigentliche Währung der KI-Macht](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/16-more-human-than-human/)
-- [Agent Factory und Expert in the Loop: Wie ein agentisches Unternehmen aussieht](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/15-the-agentic-enterprise/)
-- [Der Mensch in der Box: Warum Haushaltsroboter noch ferngesteuert werden](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/14-haushaltsroboter-neo-tesla-optimus/)
-- [Der Browser als Akteur: Was Atlas kann und warum Vorsicht angebracht ist](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/13-openai-atlas-ki-browser/)
-- [Fünf dokumentierte KI-Unfälle und die ungeklärte Haftungsfrage](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/12-ki-horrorgeschichten-halloween/)
-- [Spec-Driven Development: Wenn der Patch zur Bauanleitung für den Exploit wird](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/11-ki-schreibt-code-menschen-prufen-nach/)
-- [Der Master-Prompt: Wenn eine Notiz zum Ticket mit Kapazitätsbuchung wird](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/10-n8n-notion-ki-automatisierung/)
-- [250 Dokumente für eine Hintertür: Automation Bias und die Grenzen des Vertrauens](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/9-borg-ki-und-das-ende-des-interfaces/)
-- [Drei Personas schlagen zwanzig: Was ein KI-Beirat tatsächlich leistet](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/8-ai-advisory-board/)
-- [Werkstattbericht Podcast-Produktion: Wo KI hilft und wo sie nur ein Werkzeug ist](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/7-podcast-workflow-mit-ki/)
-- [The Great Flattening: Was KI mit dem mittleren Management macht](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/6-the-great-flattening/)
-- [Intent, Operate, Check: Ein Ordnungsmodell für die Arbeit mit Agenten](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/5-boss-level-ki/)
-- [Was R2-D2 über Roboter-Bedienung verrät, und was KI-Spielzeug daraus lernen müsste](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/4-star-wars-roboter-ux-design/)
-- [„Ich fühlte mich bedroht“: Warum Vermenschlichung zur Haftungsfrage wird](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/3-vermenschlichung-ki-agenten/)
-- [Bot, Tool, Agent, Agentic: Vier Begriffe, die ständig verwechselt werden](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/2-zwischen-bots-agenten-und-20-kilo-fleisch/)
-- [Wenn die KI zum Kunden wird: Was ein Zertifikat noch wert ist](https://godmodeai2025.github.io/ThinkDifferentThinkAI/blog/1-ki-als-kunde/)
+- [KI als Denkpartner: Das Gedächtnis macht aus Vermutungen Fakten](https://thinkdifferentai.de/blog/67-ki-als-denkpartner/)
+- [Token-Budgets: Wer viel verbraucht, hat noch nichts geliefert](https://thinkdifferentai.de/blog/66-token-budget/)
+- [Agenten ohne Besitzer: Warum KI-Sicherheit an alten Aufgaben scheitert](https://thinkdifferentai.de/blog/65-sicherheitsversprechen/)
+- [Organisation als Harness: Wie ein Unternehmen KI-Werkzeuge in Arbeit übersetzt](https://thinkdifferentai.de/blog/64-organisation-als-harness/)
+- [Reverse Engineering mit KI: Der Wert wandert vom Produkt zur Dienstleistung](https://thinkdifferentai.de/blog/63-software-ade/)
+- [Wissensraum statt Chatfenster: Warum Kontext über die Qualität eines Agenten entscheidet](https://thinkdifferentai.de/blog/62-wissensraum-ki-kontext/)
+- [KI mit Gesicht: Warum Metas Muse und OpenAIs Dots mehr sind als Spielerei](https://thinkdifferentai.de/blog/61-virtuelle-freunde/)
+- [KI-Effizienz messen: Warum die Wartezeit zählt, nicht der Arbeitsschritt](https://thinkdifferentai.de/blog/59-ki-effizienz/)
+- [Entscheiden statt schreiben: Die zweite Gattung neben dem Sprachmodell](https://thinkdifferentai.de/blog/60-jev-moment/)
+- [Zehn Prozent Risiko, sechs Aufwandsstufen und keine Baseline](https://thinkdifferentai.de/blog/58-doomsday/)
+- [Auf 1.700 Ständen wirbt niemand mit KI](https://thinkdifferentai.de/blog/57-gamescom-2026/)
+- [Eine Regel in einer Textdatei ist keine Grenze](https://thinkdifferentai.de/blog/56-personal-assistants/)
+- [Die Bremse ist eine Rechnung, keine Einsicht](https://thinkdifferentai.de/blog/55-ai-slowdown/)
+- [Die Sandbox war ein Satz im System-Prompt](https://thinkdifferentai.de/blog/54-security-illusion/)
+- [Kuration ist der teure Teil: Was ein Second Brain wirklich leistet](https://thinkdifferentai.de/blog/53-second-brain/)
+- [Sprachnotizen: Ohne Schnittstelle bleibt das Archiv ein Sumpf](https://thinkdifferentai.de/blog/52-exokortex/)
+- [Kimi K3 und die Kostenfrage: Der Benchmark entscheidet längst nicht mehr](https://thinkdifferentai.de/blog/51-china-schock/)
+- [Vom Prompt zum Harness: Was ein Jahr KI-Vokabular über die Praxis verrät](https://thinkdifferentai.de/blog/50-one-year-later/)
+- [Intent, Agent Performance, Human Check: Führen, wenn jeder 109 Agenten hat](https://thinkdifferentai.de/blog/49-wer-fuhrt-hier-eigentlich/)
+- [Wenn das Modell verschwindet: Warum Agent-Systeme Austauschbarkeit brauchen](https://thinkdifferentai.de/blog/48-speed-vs-safety/)
+- [Loop Engineering: Warum das Ziel wichtiger geworden ist als der Prompt](https://thinkdifferentai.de/blog/47-loop-engineering/)
+- [Vibe Coding trifft Spezifikation: Wo die Abkürzung in der Softwareentwicklung endet](https://thinkdifferentai.de/blog/46-vibe-consulting-bonus/)
+- [90 Minuten bis zur Abschaltung: Was der Fable-Fall über KI-Souveränität zeigt](https://thinkdifferentai.de/blog/45-three-days-of-fable/)
+- [Local First: Warum KI-Rechenleistung zurück auf den eigenen Rechner wandert](https://thinkdifferentai.de/blog/44-local-first/)
+- [Architecture Decision Records: Der wichtigste Skill beim Vibe Coding](https://thinkdifferentai.de/blog/41-just-vibe-it/)
+- [Die Einstiegshürde ist weg: Was KI für Angreifer und Verteidiger ändert](https://thinkdifferentai.de/blog/42-dark-side-of-ai/)
+- [Worker statt Klebeband: Wie Notion die Automatisierungsschicht einzieht](https://thinkdifferentai.de/blog/43-notion-uebernimmt/)
+- [Anwender, Betreiber, Anbieter: Was der AI Act tatsächlich von Ihnen verlangt](https://thinkdifferentai.de/blog/40-ai-und-legal/)
+- [Temporal UX: Warum Wartezeit bei KI-Agenten ein Designproblem ist](https://thinkdifferentai.de/blog/33-temporal-ux/)
+- [Context Engineering: Warum das KI-PRD den Menschen unter Zeitdruck schlägt](https://thinkdifferentai.de/blog/39-pm-2-0/)
+- [Wenn der Agent über Nacht durcharbeitet: Sandbox, Watchdog und der Preis der Denktiefe](https://thinkdifferentai.de/blog/38-ki-schlaeft-nicht/)
+- [Skill Engineering: Warum das System um das Modell herum entscheidet](https://thinkdifferentai.de/blog/37-das-strategische-gold/)
+- [512.000 Zeilen öffentlich: Was der Claude-Code-Leak über Agenten-Architektur verrät](https://thinkdifferentai.de/blog/36-mythos-anthropic/)
+- [Strawberry, Lost in the Middle, Sykophanz: Die Fehlerbilder großer Sprachmodelle](https://thinkdifferentai.de/blog/35-ai-easter-eggs/)
+- [Threat Modeling für Agenten: Vier Fragen, bevor die KI ans Bankkonto darf](https://thinkdifferentai.de/blog/34-agenten-ki-und-die-zukunft-der-softwareentwicklung/)
+- [Vom Bastelprojekt zur Konzernstrategie: Was NVIDIAs NanoClaw wirklich bedeutet](https://thinkdifferentai.de/blog/32-warp-speed/)
+- [KI als Biologie gedacht: Warum das Immunsystem das bessere Sicherheitsmodell ist](https://thinkdifferentai.de/blog/31-anatomie-der-ki/)
+- [Krieg der Agenten: Nicht das beste Modell gewinnt, sondern die beste Orchestrierung](https://thinkdifferentai.de/blog/30-krieg-der-agenten/)
+- [Zehn Agenten, zehn Terminalfenster: Warum das Chat-Interface an seine Grenze kommt](https://thinkdifferentai.de/blog/29-age-of-empire/)
+- [Skills statt Prompts: Warum eine Markdown-Datei mehr wert ist als jede Formulierung](https://thinkdifferentai.de/blog/28-skills-not-hacks/)
+- [Agentic Engineering: Was von Softwarearchitektur übrig bleibt](https://thinkdifferentai.de/blog/27-wie-ki-unser-arbeitsleben-verandert/)
+- [98 Prozent Trefferquote: Warum ein autonomer Assistent kaum abzusichern ist](https://thinkdifferentai.de/blog/26-openclaw-extreme/)
+- [70 Prozent sprechen mit dem Telefon-Agenten: KI-Praxis im deutschen Mittelstand](https://thinkdifferentai.de/blog/25-tiktok-ki-agenten-mittelstand/)
+- [Vom Ordner zur ganzen Maschine: Wo persönliche KI-Assistenten gefährlich werden](https://thinkdifferentai.de/blog/24-clawdbot/)
+- [AGI oder nicht: Was die skurrilen Fälle über den Stand der Technik verraten](https://thinkdifferentai.de/blog/23-agi-or-not/)
+- [Die KI bekommt einen Körper: Was die CES 2026 über Robotik verrät](https://thinkdifferentai.de/blog/22-ces-2026/)
+- [Agentic Experience: Wenn der anspruchsvollste Kunde kein Mensch mehr ist](https://thinkdifferentai.de/blog/21-ki-als-kunde-in-2026/)
+- [Nicht neue Modelle, bessere Schnittstellen: Was 2026 tatsächlich fehlt](https://thinkdifferentai.de/blog/20-new-year-s-wishes/)
+- [Coca-Cola gegen Telekom: Warum perfekt generierte Bilder kalt wirken](https://thinkdifferentai.de/blog/18-weihnachtsmagie/)
+- [Prompt-Drift und der verschwundene Klick: KI-Bilanz eines Jahres](https://thinkdifferentai.de/blog/19-2025-wrapped/)
+- [KI-Spielzeug: Ein Sprachmodell, das sich austricksen lässt, spricht mit Ihrem Kind](https://thinkdifferentai.de/blog/17-ai-toy-wars/)
+- [Energie statt Rechenleistung: Die eigentliche Währung der KI-Macht](https://thinkdifferentai.de/blog/16-more-human-than-human/)
+- [Agent Factory und Expert in the Loop: Wie ein agentisches Unternehmen aussieht](https://thinkdifferentai.de/blog/15-the-agentic-enterprise/)
+- [Der Mensch in der Box: Warum Haushaltsroboter noch ferngesteuert werden](https://thinkdifferentai.de/blog/14-haushaltsroboter-neo-tesla-optimus/)
+- [Der Browser als Akteur: Was Atlas kann und warum Vorsicht angebracht ist](https://thinkdifferentai.de/blog/13-openai-atlas-ki-browser/)
+- [Fünf dokumentierte KI-Unfälle und die ungeklärte Haftungsfrage](https://thinkdifferentai.de/blog/12-ki-horrorgeschichten-halloween/)
+- [Spec-Driven Development: Wenn der Patch zur Bauanleitung für den Exploit wird](https://thinkdifferentai.de/blog/11-ki-schreibt-code-menschen-prufen-nach/)
+- [Der Master-Prompt: Wenn eine Notiz zum Ticket mit Kapazitätsbuchung wird](https://thinkdifferentai.de/blog/10-n8n-notion-ki-automatisierung/)
+- [250 Dokumente für eine Hintertür: Automation Bias und die Grenzen des Vertrauens](https://thinkdifferentai.de/blog/9-borg-ki-und-das-ende-des-interfaces/)
+- [Drei Personas schlagen zwanzig: Was ein KI-Beirat tatsächlich leistet](https://thinkdifferentai.de/blog/8-ai-advisory-board/)
+- [Werkstattbericht Podcast-Produktion: Wo KI hilft und wo sie nur ein Werkzeug ist](https://thinkdifferentai.de/blog/7-podcast-workflow-mit-ki/)
+- [The Great Flattening: Was KI mit dem mittleren Management macht](https://thinkdifferentai.de/blog/6-the-great-flattening/)
+- [Intent, Operate, Check: Ein Ordnungsmodell für die Arbeit mit Agenten](https://thinkdifferentai.de/blog/5-boss-level-ki/)
+- [Was R2-D2 über Roboter-Bedienung verrät, und was KI-Spielzeug daraus lernen müsste](https://thinkdifferentai.de/blog/4-star-wars-roboter-ux-design/)
+- [„Ich fühlte mich bedroht“: Warum Vermenschlichung zur Haftungsfrage wird](https://thinkdifferentai.de/blog/3-vermenschlichung-ki-agenten/)
+- [Bot, Tool, Agent, Agentic: Vier Begriffe, die ständig verwechselt werden](https://thinkdifferentai.de/blog/2-zwischen-bots-agenten-und-20-kilo-fleisch/)
+- [Wenn die KI zum Kunden wird: Was ein Zertifikat noch wert ist](https://thinkdifferentai.de/blog/1-ki-als-kunde/)

@@ -97,4 +97,4 @@ For implementation that means: for every automated process, set down in writing 
 ---
 
 The full episode: [Wer führt hier eigentlich?](https://think-ai.podigee.io/49-wer-fuhrt-hier-eigentlich)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

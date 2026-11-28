@@ -85,4 +85,4 @@ And write down the five points of an agent strategy before the first business un
 ---
 
 The full episode: [Warp Speed](https://think-ai.podigee.io/32-warp-speed)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

@@ -79,4 +79,4 @@ Zur titelgebenden Frage: Nein, eine KI braucht keinen Urlaub. Ihr fehlen körper
 ---
 
 Die ganze Folge: [Hat eine KI eigentlich Urlaub?](https://think-ai.podigee.io/3-vermenschlichung-ki-agenten)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

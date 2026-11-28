@@ -87,4 +87,4 @@ The effort for that is manageable. The effort of doing the same under time press
 ---
 
 The full episode: [Three Days of Fable](https://think-ai.podigee.io/45-three-days-of-fable)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

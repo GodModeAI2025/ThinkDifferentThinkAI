@@ -81,4 +81,4 @@ For practice, the spectacular headlines matter least. Anyone implementing someth
 ---
 
 The full episode: [Doomsday](https://think-ai.podigee.io/58-doomsday)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

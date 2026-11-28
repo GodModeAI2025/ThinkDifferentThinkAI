@@ -62,4 +62,4 @@ Für Führungskräfte heißt das: Stellen Sie die Frage nach dem Gerüst um das 
 ---
 
 Die ganze Folge: [Organisation als Harness](https://think-ai.podigee.io/64-organisation-als-harness)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

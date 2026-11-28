@@ -81,4 +81,4 @@ A sentence from Benjamin Franklin fits at the end, with which the episode closes
 ---
 
 The full episode: [Temporal UX](https://think-ai.podigee.io/33-temporal-ux)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

@@ -93,4 +93,4 @@ And if you buy AI toys: reckon with an update changing the personality, and prep
 ---
 
 The full episode: [Von Star Wars zu Toy Wars](https://think-ai.podigee.io/4-star-wars-roboter-ux-design)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

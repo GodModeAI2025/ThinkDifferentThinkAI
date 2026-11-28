@@ -79,4 +79,4 @@ The second measurement concerns your own work with the model: how often do you h
 ---
 
 The full episode: [KI Effizienz](https://think-ai.podigee.io/59-ki-effizienz)
-All episodes with full transcripts: [Think Different. Think AI. Archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. Archive](https://thinkdifferentai.de/)

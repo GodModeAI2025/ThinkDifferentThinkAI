@@ -76,4 +76,4 @@ Praktisch bleibt die Gegenrechnung: Wer heute keine Arbeitsweise auf die verfüg
 ---
 
 Die ganze Folge: [AI SlowDown](https://think-ai.podigee.io/55-ai-slowdown)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

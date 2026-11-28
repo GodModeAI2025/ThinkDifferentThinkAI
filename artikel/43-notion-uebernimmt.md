@@ -85,4 +85,4 @@ Der rote Faden der Folge bleibt trotzdem derselbe wie sonst: Die Technik kann ei
 ---
 
 Die ganze Folge: [Notion übernimmt](https://think-ai.podigee.io/43-notion-uebernimmt)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

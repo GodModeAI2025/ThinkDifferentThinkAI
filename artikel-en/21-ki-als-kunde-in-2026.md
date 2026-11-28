@@ -81,4 +81,4 @@ The new supreme discipline is called Agentic Experience, and it decides customer
 ---
 
 The full episode: [KI als Kunde in 2026](https://think-ai.podigee.io/21-ki-als-kunde-in-2026)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

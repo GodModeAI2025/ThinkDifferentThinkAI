@@ -85,4 +85,4 @@ And check your cost calculation against the highest effort mode, not against the
 ---
 
 The full episode: [KI schläft nicht !](https://think-ai.podigee.io/38-ki-schlaeft-nicht)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

@@ -85,4 +85,4 @@ Und legen Sie für jeden automatisierten Vorgang fest, wer die Absicht formulier
 ---
 
 Die ganze Folge: [Boss-Level KI](https://think-ai.podigee.io/5-boss-level-ki)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

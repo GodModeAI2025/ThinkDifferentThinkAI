@@ -75,4 +75,4 @@ What the episode shows beyond that applies more generally. Prompt injection is n
 ---
 
 The full episode: [OpenClaw](https://think-ai.podigee.io/26-openclaw-extreme)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

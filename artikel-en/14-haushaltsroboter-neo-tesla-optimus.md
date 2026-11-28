@@ -75,4 +75,4 @@ That is the more likely path: not one device that can do everything, but many th
 ---
 
 The full episode: [Robot Slavery](https://think-ai.podigee.io/14-haushaltsroboter-neo-tesla-optimus)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

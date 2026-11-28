@@ -89,4 +89,4 @@ Für den Einstieg empfiehlt Beckmann einen kommerziellen Master-Prompt von Notio
 ---
 
 Die ganze Folge: [Automation trifft Organisation: n8n × Notion](https://think-ai.podigee.io/10-n8n-notion-ki-automatisierung)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

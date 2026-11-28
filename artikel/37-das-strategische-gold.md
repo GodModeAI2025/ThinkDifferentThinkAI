@@ -85,4 +85,4 @@ Für die Organisation kommt eine zweite Frage dazu, und sie ist die unbequemere:
 ---
 
 Die ganze Folge: [Das strategische Gold](https://think-ai.podigee.io/37-das-strategische-gold)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

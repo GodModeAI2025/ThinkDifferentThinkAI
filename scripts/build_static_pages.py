@@ -34,7 +34,7 @@ from urllib.parse import quote
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import blog  # noqa: E402  (liegt neben dieser Datei)
 
-DEFAULT_BASE_URL = "https://godmodeai2025.github.io/ThinkDifferentThinkAI"
+DEFAULT_BASE_URL = "https://thinkdifferentai.de"
 SERIES_NAME = "Think Different. Think AI."
 SERIES_URL = "https://think-ai.podigee.io/"
 FEED_URL = "https://think-ai.podigee.io/feed/mp3"

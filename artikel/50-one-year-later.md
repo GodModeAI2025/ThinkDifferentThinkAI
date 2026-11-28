@@ -99,4 +99,4 @@ Wer daraus etwas mitnehmen will, prüft die eigene Umgebung an einer einfachen F
 ---
 
 Die ganze Folge: [One Year Later](https://think-ai.podigee.io/50-one-year-later)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

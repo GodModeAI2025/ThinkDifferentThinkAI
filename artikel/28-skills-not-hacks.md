@@ -83,4 +83,4 @@ Danach gilt für jeden weiteren dieselbe Frage: Soll ein Kollege das übernehmen
 ---
 
 Die ganze Folge: [Skills Not Hacks!](https://think-ai.podigee.io/28-skills-not-hacks)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

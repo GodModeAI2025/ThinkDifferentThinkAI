@@ -85,4 +85,4 @@ Der Rat der beiden Gäste ist entsprechend unspektakulär und richtig: Nehmen Si
 ---
 
 Die ganze Folge: [Vibe Consulting & Bonus](https://think-ai.podigee.io/46-vibe-consulting-bonus)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

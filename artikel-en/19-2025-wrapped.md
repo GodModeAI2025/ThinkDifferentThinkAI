@@ -83,4 +83,4 @@ The large-scale delegation of whole goals instead of individual prompts remained
 ---
 
 The full episode: [2025 Wrapped](https://think-ai.podigee.io/19-2025-wrapped)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

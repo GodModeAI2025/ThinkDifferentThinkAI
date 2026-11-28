@@ -83,4 +83,4 @@ Die große Delegation ganzer Ziele statt einzelner Prompts blieb ein Thema fürs
 ---
 
 Die ganze Folge: [2025 Wrapped](https://think-ai.podigee.io/19-2025-wrapped)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

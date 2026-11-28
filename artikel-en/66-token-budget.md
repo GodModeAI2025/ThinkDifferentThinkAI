@@ -89,4 +89,4 @@ Mark also mentions a study that he saw forwarded by a specialist author. It is s
 ---
 
 The full episode: [Token Budget](https://think-ai.podigee.io/66-token-budget)
-All episodes with full transcripts: [Think Different. Think AI. Archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. Archive](https://thinkdifferentai.de/)

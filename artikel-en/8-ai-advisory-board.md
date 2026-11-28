@@ -83,4 +83,4 @@ The episode's conclusion does not sound like an AI conclusion at first, and it l
 ---
 
 The full episode: [AI ADVISORY BOARD](https://think-ai.podigee.io/8-ai-advisory-board)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

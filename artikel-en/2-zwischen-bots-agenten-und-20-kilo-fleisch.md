@@ -75,4 +75,4 @@ The thesis the episode ends on is remarkably level-headed and has held up: AI is
 ---
 
 The full episode: [Zwischen Bots, Agenten und 20 Kilo Fleisch](https://think-ai.podigee.io/2-zwischen-bots-agenten-und-20-kilo-fleisch)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

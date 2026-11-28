@@ -88,4 +88,4 @@ Two caveats remain. The performance figures come from the vendor and were measur
 ---
 
 The full episode: [JEV Moment](https://think-ai.podigee.io/60-jev-moment)
-All episodes with full transcripts: [Think Different. Think AI. Archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. Archive](https://thinkdifferentai.de/)

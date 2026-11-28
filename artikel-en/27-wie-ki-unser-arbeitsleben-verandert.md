@@ -87,4 +87,4 @@ For teams that means, concretely: check which of your structures have technical 
 ---
 
 The full episode: [Wie KI unser Arbeitsleben verändert!](https://think-ai.podigee.io/27-wie-ki-unser-arbeitsleben-verandert)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

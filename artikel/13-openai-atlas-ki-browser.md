@@ -77,4 +77,4 @@ Das ist keine Ablehnung der Technik. Es ist die Anerkennung, dass ein Angriffswe
 ---
 
 Die ganze Folge: [THE BROWSER STRIKES BACK](https://think-ai.podigee.io/13-openai-atlas-ki-browser)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

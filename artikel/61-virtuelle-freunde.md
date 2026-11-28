@@ -64,4 +64,4 @@ Für die Praxis heißt das: Prüfen Sie, welche Aufgaben ein Avatar übernehmen 
 ---
 
 Die ganze Folge: [Virtuelle Freunde](https://think-ai.podigee.io/61-virtuelle-freunde)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

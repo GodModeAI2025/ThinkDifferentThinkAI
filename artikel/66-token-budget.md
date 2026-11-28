@@ -89,4 +89,4 @@ Mark nennt noch eine Studie, die er von einem Fachautor weitergeleitet sah. Sie 
 ---
 
 Die ganze Folge: [Token Budget](https://think-ai.podigee.io/66-token-budget)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

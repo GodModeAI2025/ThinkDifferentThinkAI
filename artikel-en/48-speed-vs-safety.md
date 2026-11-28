@@ -87,4 +87,4 @@ And how much of your investment sits in the model, how much in everything around
 ---
 
 The full episode: [Speed vs. Safety](https://think-ai.podigee.io/48-speed-vs-safety)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

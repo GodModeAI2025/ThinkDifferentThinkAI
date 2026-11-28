@@ -79,4 +79,4 @@ On the question that gives the episode its title: no, an AI does not need a holi
 ---
 
 The full episode: [Hat eine KI eigentlich Urlaub?](https://think-ai.podigee.io/3-vermenschlichung-ki-agenten)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

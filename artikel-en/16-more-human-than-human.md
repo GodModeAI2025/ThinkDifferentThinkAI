@@ -79,4 +79,4 @@ That models pass as human today is the least surprising news in all this. They a
 ---
 
 The full episode: [More human than human.](https://think-ai.podigee.io/16-more-human-than-human)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

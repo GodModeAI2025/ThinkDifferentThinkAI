@@ -87,4 +87,4 @@ Der Aufwand dafür ist überschaubar. Der Aufwand, dasselbe unter Zeitdruck zu t
 ---
 
 Die ganze Folge: [Three Days of Fable](https://think-ai.podigee.io/45-three-days-of-fable)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

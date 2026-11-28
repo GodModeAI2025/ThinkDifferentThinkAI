@@ -79,4 +79,4 @@ Es geht nicht darum, mit möglichst vielen Tokens zu beeindrucken. Es geht darum
 ---
 
 Die ganze Folge: [Loop Engineering](https://think-ai.podigee.io/47-loop-engineering)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

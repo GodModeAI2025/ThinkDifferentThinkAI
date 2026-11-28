@@ -79,4 +79,4 @@ Die zweite Messung betrifft die eigene Arbeit mit dem Modell: Wie oft müssen Si
 ---
 
 Die ganze Folge: [KI Effizienz](https://think-ai.podigee.io/59-ki-effizienz)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

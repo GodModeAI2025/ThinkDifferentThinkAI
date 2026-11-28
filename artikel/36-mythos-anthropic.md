@@ -83,4 +83,4 @@ Und behandeln Sie Ihr Harness nicht als Geschäftsgeheimnis, sondern als Betrieb
 ---
 
 Die ganze Folge: [Mythos Anthropic](https://think-ai.podigee.io/36-mythos-anthropic)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

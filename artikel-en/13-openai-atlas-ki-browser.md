@@ -77,4 +77,4 @@ That is not a rejection of the technology. It is the recognition that an attack 
 ---
 
 The full episode: [THE BROWSER STRIKES BACK](https://think-ai.podigee.io/13-openai-atlas-ki-browser)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

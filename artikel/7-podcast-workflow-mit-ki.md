@@ -81,4 +81,4 @@ Zum Schluss ein Blick auf weitere Podcast-Experimente, die unterschiedlich weit 
 ---
 
 Die ganze Folge: [Hinter den Kulissen von Think Different! Think AI!](https://think-ai.podigee.io/7-podcast-workflow-mit-ki)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

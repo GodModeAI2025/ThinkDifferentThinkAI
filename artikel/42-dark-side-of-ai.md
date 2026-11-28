@@ -101,4 +101,4 @@ Dieselbe Technologie steckt übrigens hinter medizinischer Diagnostik, die Leben
 ---
 
 Die ganze Folge: [Dark Side of AI](https://think-ai.podigee.io/42-dark-side-of-ai)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

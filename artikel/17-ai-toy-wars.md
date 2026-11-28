@@ -83,4 +83,4 @@ Wenn eine dieser Fragen im Datenblatt nicht beantwortet wird, ist das die Antwor
 ---
 
 Die ganze Folge: [AI Toy Wars](https://think-ai.podigee.io/17-ai-toy-wars)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

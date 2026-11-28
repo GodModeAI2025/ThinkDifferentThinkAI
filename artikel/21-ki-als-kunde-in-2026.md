@@ -81,4 +81,4 @@ Die neue Königsdisziplin heißt Agentic Experience, und sie entscheidet über K
 ---
 
 Die ganze Folge: [KI als Kunde in 2026](https://think-ai.podigee.io/21-ki-als-kunde-in-2026)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

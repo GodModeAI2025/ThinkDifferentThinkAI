@@ -81,4 +81,4 @@ Zum Schluss passt ein Satz von Benjamin Franklin, mit dem die Folge endet: Lost 
 ---
 
 Die ganze Folge: [Temporal UX](https://think-ai.podigee.io/33-temporal-ux)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

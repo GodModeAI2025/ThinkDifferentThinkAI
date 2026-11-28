@@ -97,4 +97,4 @@ The rest is a ranking, and that changes faster than a procurement process takes 
 ---
 
 The full episode: [China Schock](https://think-ai.podigee.io/51-china-schock)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

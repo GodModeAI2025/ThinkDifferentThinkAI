@@ -85,4 +85,4 @@ And reckon with your security updates being read as a blueprint. Anyone who has 
 ---
 
 The full episode: [KI schreibt Code, Menschen prüfen nach !](https://think-ai.podigee.io/11-ki-schreibt-code-menschen-prufen-nach)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

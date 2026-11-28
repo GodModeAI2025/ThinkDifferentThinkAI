@@ -83,4 +83,4 @@ Beispielhaft für den Umgang mit Mitarbeitenden nennt die Folge die Rundmail des
 ---
 
 Die ganze Folge: [TikTok AI Coach](https://think-ai.podigee.io/25-tiktok-ki-agenten-mittelstand)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

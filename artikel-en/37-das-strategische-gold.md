@@ -85,4 +85,4 @@ For the organisation a second question comes along, and it is the more uncomfort
 ---
 
 The full episode: [Das strategische Gold](https://think-ai.podigee.io/37-das-strategische-gold)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

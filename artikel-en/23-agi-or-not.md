@@ -83,4 +83,4 @@ Quite practically, the episode also shows what is already useful today: Claude C
 ---
 
 The full episode: [AGI or NOT](https://think-ai.podigee.io/23-agi-or-not)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

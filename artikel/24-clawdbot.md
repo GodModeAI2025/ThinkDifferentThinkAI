@@ -77,4 +77,4 @@ Beides kann die richtige Wahl sein. Der Fehler besteht darin, den Unterschied ni
 ---
 
 Die ganze Folge: [Clawdbot](https://think-ai.podigee.io/24-clawdbot)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)
