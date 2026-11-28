@@ -23,7 +23,7 @@ WPM = 200
 STRINGS = {
     "de": {
         "blog_title": "Blog",
-        "feed_title": "Blog — Think Different. Think AI.",
+        "feed_title": "Blog | Think Different. Think AI.",
         "feed_desc": "Zu jeder Folge ein Fachartikel: eingeordnet, belegt und in "
                      "zehn Minuten gelesen.",
         "feed_link": "RSS abonnieren",
@@ -43,7 +43,7 @@ STRINGS = {
     },
     "en": {
         "blog_title": "Blog",
-        "feed_title": "Blog (English) — Think Different. Think AI.",
+        "feed_title": "Blog (English) | Think Different. Think AI.",
         "feed_desc": "One in-depth article per episode: contextualised, sourced and "
                      "read in ten minutes.",
         "feed_link": "Subscribe via RSS",

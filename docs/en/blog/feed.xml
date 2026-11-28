@@ -3,7 +3,7 @@
      xmlns:content="http://purl.org/rss/1.0/modules/content/"
      xmlns:dc="http://purl.org/dc/elements/1.1/">
 <channel>
-  <title>Blog (English) — Think Different. Think AI.</title>
+  <title>Blog (English) | Think Different. Think AI.</title>
   <link>https://thinkdifferentai.de/en/blog/</link>
   <atom:link href="https://thinkdifferentai.de/en/blog/feed.xml" rel="self" type="application/rss+xml"/>
   <description>One in-depth article per episode: contextualised, sourced and read in ten minutes.</description>
@@ -11,7 +11,7 @@
   <generator>scripts/build_static_pages.py</generator>
   <image>
     <url>https://thinkdifferentai.de/covers/67-ki-als-denkpartner.jpg</url>
-    <title>Blog (English) — Think Different. Think AI.</title>
+    <title>Blog (English) | Think Different. Think AI.</title>
     <link>https://thinkdifferentai.de/en/blog/</link>
   </image>
   <item>

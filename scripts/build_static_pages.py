@@ -548,13 +548,13 @@ def render_episode_page(episode: dict, lang: str, base_url: str, *, prev_ep, nex
     # Der Standard-Abbinder aus der Podigee-Beschreibung wird hier abgeschnitten.
     # Er gehoert in die Podcast-Apps; die Seite hat einen eigenen Abo-Bereich, und
     # 52 Mal derselbe Block waere nur Rauschen.
-    quelle = re.split(r"\n\s*—\s*\n(?=Think Different\. Think AI\. mit )", quelle)[0]
+    quelle = re.split(r"\n\s*(?:—\s*\n)?(?=Think Different\. Think AI\. mit )", quelle)[0]
     desc_paragraphs = [p.strip() for p in quelle.split("\n") if p.strip()]
     lead = desc_paragraphs[0] if desc_paragraphs else ""
     rest = desc_paragraphs[1:]
     description = meta_description(rest[0] if rest else lead)
 
-    page_title = f"{title_text} — {t['title_suffix']} | {SERIES_NAME}"
+    page_title = f"{title_text} | {t['title_suffix']} | {SERIES_NAME}"
 
     pub_dt = episode["published"]
     up = "../../"
@@ -955,14 +955,14 @@ def build(site_dir: Path, repo_root: Path, base_url: str) -> dict:
                        rfc822=rfc822, koerper=None))
 
         write(site_dir / ordner / "index.html", page_shell(
-            lang=lang, title=f"{st['blog_title']} — {SERIES_NAME}",
+            lang=lang, title=f"{st['blog_title']} | {SERIES_NAME}",
             description=st["blog_intro"], canonical=idx_can, alternates=idx_alts,
             image=f"{base_url}/artikelbilder/{eintraege[0]['slug']}.jpg",
             body=idx_body, depth=tiefe, page_type="website",
             feed=(feed_url, st["feed_title"]),
             jsonld=[{
                 "@context": "https://schema.org", "@type": "Blog",
-                "name": f"{st['blog_title']} — {SERIES_NAME}",
+                "name": f"{st['blog_title']} | {SERIES_NAME}",
                 "url": idx_can, "inLanguage": lang,
                 "description": st["blog_intro"],
                 "blogPost": [{"@type": "BlogPosting", "headline": a["titel"],
@@ -1001,7 +1001,7 @@ def build(site_dir: Path, repo_root: Path, base_url: str) -> dict:
                 next_a=(nach["titel"], f'../{nach["slug"]}/') if nach else None,
             )
             write(site_dir / ordner / a["slug"] / "index.html", page_shell(
-                lang=lang, title=f'{a["titel"]} — {SERIES_NAME}',
+                lang=lang, title=f'{a["titel"]} | {SERIES_NAME}',
                 description=meta_description(a["teaser"] or a["titel"]),
                 canonical=can, alternates=alts,
                 image=f'{base_url}/artikelbilder/{a["slug"]}.jpg' if hat_bild else f"{base_url}/",
@@ -1017,7 +1017,7 @@ def build(site_dir: Path, repo_root: Path, base_url: str) -> dict:
                     "author": [{"@type": "Person", "name": n.strip()}
                                for n in (a["autor"] or "Mark Zimmermann").replace(" und ", " and ").split(" and ")],
                     "publisher": {"@type": "Organization", "name": SERIES_NAME},
-                    "isPartOf": {"@type": "Blog", "name": f"{st['blog_title']} — {SERIES_NAME}",
+                    "isPartOf": {"@type": "Blog", "name": f"{st['blog_title']} | {SERIES_NAME}",
                                  "url": idx_can},
                     "about": {"@type": "PodcastEpisode", "name": ep["title"],
                               "url": f"{base_url}/{lang}/{a['slug']}/"},
@@ -1086,7 +1086,7 @@ def build(site_dir: Path, repo_root: Path, base_url: str) -> dict:
                           ("x-default", f"{base_url}/themen/{topic['slug']}/")]
             suffix = "Folgen und Transkripte" if L == "de" else "episodes and transcripts"
             page = render_list_page(
-                lang=L, title=f"{name} — {suffix} | {SERIES_NAME}",
+                lang=L, title=f"{name} | {suffix} | {SERIES_NAME}",
                 heading=name, intro=intro, entries=entries,
                 canonical=canonical, base_url=base_url, depth=tiefe,
                 alternates=alternates,
@@ -1148,7 +1148,7 @@ def build(site_dir: Path, repo_root: Path, base_url: str) -> dict:
                 person["affiliation"] = {"@type": "Organization", "name": org}
             titel_suffix = "Folgen" if L == "de" else "episodes"
             write(site_dir / (P + S["gaeste"]) / slug / "index.html", render_list_page(
-                lang=L, title=f"{info['name']} — {titel_suffix} | {SERIES_NAME}",
+                lang=L, title=f"{info['name']} | {titel_suffix} | {SERIES_NAME}",
                 heading=info["name"], intro=intro, entries=entries,
                 canonical=canonical, base_url=base_url, depth=tiefe,
                 alternates=alternates,
@@ -1375,7 +1375,7 @@ def build(site_dir: Path, repo_root: Path, base_url: str) -> dict:
             "## Folgen", ""]
     for ep in reversed(episodes):
         date = ep["published"].date().isoformat() if ep["published"] else ""
-        llms.append(f"- [{ep['title']}]({base_url}/de/{ep['slug']}/) — {date}")
+        llms.append(f"- [{ep['title']}]({base_url}/de/{ep['slug']}/), {date}")
     # Die Fachartikel sind redaktionelle Texte, keine Transkripte. Ein eigener
     # Abschnitt, damit ein Modell beides nicht durcheinanderbringt.
     if artikel["de"]:
