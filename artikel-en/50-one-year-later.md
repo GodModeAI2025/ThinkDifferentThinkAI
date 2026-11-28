@@ -99,4 +99,4 @@ Anyone wanting to take something from that tests their own environment against a
 ---
 
 The full episode: [One Year Later](https://think-ai.podigee.io/50-one-year-later)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

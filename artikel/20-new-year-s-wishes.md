@@ -83,4 +83,4 @@ Kein Wunsch nach einem neuen Modell also, sondern nach besseren Schnittstellen z
 ---
 
 Die ganze Folge: [New Year's wishes](https://think-ai.podigee.io/20-new-year-s-wishes)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

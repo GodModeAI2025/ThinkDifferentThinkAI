@@ -83,4 +83,4 @@ Einen Plan A gibt es bei diesem Tempo für niemanden. Was hilft, sind möglichst
 ---
 
 Die ganze Folge: [Krieg der Agenten](https://think-ai.podigee.io/30-krieg-der-agenten)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

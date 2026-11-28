@@ -85,4 +85,4 @@ Und prüfen Sie Ihre Kostenrechnung gegen den höchsten Effort-Modus, nicht gege
 ---
 
 Die ganze Folge: [KI schläft nicht !](https://think-ai.podigee.io/38-ki-schlaeft-nicht)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

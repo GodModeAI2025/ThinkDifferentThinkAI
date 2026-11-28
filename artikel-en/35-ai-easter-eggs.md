@@ -85,4 +85,4 @@ That is not a criticism of the technology. It is the operating manual.
 ---
 
 The full episode: [AI Easter Eggs](https://think-ai.podigee.io/35-ai-easter-eggs)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

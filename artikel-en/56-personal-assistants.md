@@ -80,4 +80,4 @@ Anyone reversing that order builds the boundary into a text file and hopes for c
 ---
 
 The full episode: [Personal Assistants](https://think-ai.podigee.io/56-personal-assistants)
-All episodes with full transcripts: [Think Different. Think AI. Archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. Archive](https://thinkdifferentai.de/)

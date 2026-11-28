@@ -77,4 +77,4 @@ Widerstand ist nicht zwecklos. Er muss nur eingebaut sein statt spontan erwartet
 ---
 
 Die ganze Folge: [Borg KI und das Ende des Interfaces](https://think-ai.podigee.io/9-borg-ki-und-das-ende-des-interfaces)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

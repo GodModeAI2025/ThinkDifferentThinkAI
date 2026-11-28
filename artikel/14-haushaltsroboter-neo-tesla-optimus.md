@@ -75,4 +75,4 @@ Das ist der wahrscheinlichere Weg: nicht ein Gerät, das alles kann, sondern vie
 ---
 
 Die ganze Folge: [Robot Slavery](https://think-ai.podigee.io/14-haushaltsroboter-neo-tesla-optimus)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

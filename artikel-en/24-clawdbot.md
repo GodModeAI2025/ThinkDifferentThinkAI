@@ -77,4 +77,4 @@ Either can be the right choice. The mistake lies in not knowing the difference.
 ---
 
 The full episode: [Clawdbot](https://think-ai.podigee.io/24-clawdbot)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

@@ -83,4 +83,4 @@ And treat your harness not as a trade secret but as a means of production. The v
 ---
 
 The full episode: [Mythos Anthropic](https://think-ai.podigee.io/36-mythos-anthropic)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

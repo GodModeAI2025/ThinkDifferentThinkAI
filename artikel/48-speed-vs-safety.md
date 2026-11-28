@@ -87,4 +87,4 @@ Und wie viel Ihrer Investition steckt im Modell, wie viel im Drumherum? Der zwei
 ---
 
 Die ganze Folge: [Speed vs. Safety](https://think-ai.podigee.io/48-speed-vs-safety)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

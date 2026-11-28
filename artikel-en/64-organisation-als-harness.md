@@ -62,4 +62,4 @@ For managers this means: shift the question from the tool to the frame around it
 ---
 
 The full episode: [Organisation as harness](https://think-ai.podigee.io/64-organisation-als-harness)
-All episodes with full transcripts: [Think Different. Think AI. Archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. Archive](https://thinkdifferentai.de/)

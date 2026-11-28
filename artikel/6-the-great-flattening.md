@@ -85,4 +85,4 @@ Das Fazit der Folge bringt es auf den Punkt: Wer sich nicht mit KI beschäftigt,
 ---
 
 Die ganze Folge: [The Great Flattening](https://think-ai.podigee.io/6-the-great-flattening)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

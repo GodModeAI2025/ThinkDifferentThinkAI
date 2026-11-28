@@ -85,4 +85,4 @@ The through-line of the episode nonetheless stays the same as ever: the technolo
 ---
 
 The full episode: [Notion übernimmt](https://think-ai.podigee.io/43-notion-uebernimmt)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

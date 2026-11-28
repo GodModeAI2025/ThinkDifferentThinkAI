@@ -75,4 +75,4 @@ Die These, mit der die Folge endet, ist dabei bemerkenswert unaufgeregt und hat 
 ---
 
 Die ganze Folge: [Zwischen Bots, Agenten und 20 Kilo Fleisch](https://think-ai.podigee.io/2-zwischen-bots-agenten-und-20-kilo-fleisch)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

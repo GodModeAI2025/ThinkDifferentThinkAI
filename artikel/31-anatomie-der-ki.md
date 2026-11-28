@@ -77,4 +77,4 @@ Der Unterschied wird in dem Moment relevant, in dem ein einzelner Agent nicht me
 ---
 
 Die ganze Folge: [Anatomie der KI](https://think-ai.podigee.io/31-anatomie-der-ki)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

@@ -77,4 +77,4 @@ And calculate the costs in full. The saving in production is known, the cost of 
 ---
 
 The full episode: [Weihnachtsmagie](https://think-ai.podigee.io/18-weihnachtsmagie)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

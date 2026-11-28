@@ -83,4 +83,4 @@ At this pace nobody has a plan A. What helps is as many plan Bs as possible, wit
 ---
 
 The full episode: [Krieg der Agenten](https://think-ai.podigee.io/30-krieg-der-agenten)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

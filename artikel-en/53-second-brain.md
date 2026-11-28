@@ -111,4 +111,4 @@ And an observation worth thinking about: we have models that generate video, and
 ---
 
 The full episode: [Second Brain](https://think-ai.podigee.io/53-second-brain)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

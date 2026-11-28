@@ -68,4 +68,4 @@ Für alle außerhalb der Branche bleibt eine Beobachtung, die übertragbar ist: 
 ---
 
 Die ganze Folge: [gamescom 2026](https://think-ai.podigee.io/57-gamescom-2026)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

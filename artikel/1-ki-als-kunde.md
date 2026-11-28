@@ -87,4 +87,4 @@ Der Gedanke, mit dem der Podcast startet, trägt dabei am weitesten: Der anspruc
 ---
 
 Die ganze Folge: [KI als Kunde](https://think-ai.podigee.io/1-ki-als-kunde)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

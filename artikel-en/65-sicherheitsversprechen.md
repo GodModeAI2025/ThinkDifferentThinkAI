@@ -93,4 +93,4 @@ Warning: a policy that nobody follows in daily work does not protect the managem
 ---
 
 The full episode: [Sicherheitsversprechen](https://think-ai.podigee.io/65-sicherheitsversprechen)
-All episodes with full transcripts: [Think Different. Think AI. Archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. Archive](https://thinkdifferentai.de/)

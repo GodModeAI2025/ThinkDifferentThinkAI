@@ -77,4 +77,4 @@ The point of comparison for today's state is MS-DOS shortly before the graphical
 ---
 
 The full episode: [Local First](https://think-ai.podigee.io/44-local-first)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

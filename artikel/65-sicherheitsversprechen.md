@@ -93,4 +93,4 @@ Achtung: Eine Policy, an die sich im Alltag niemand hält, schützt die Geschäf
 ---
 
 Die ganze Folge: [Sicherheitsversprechen](https://think-ai.podigee.io/65-sicherheitsversprechen)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

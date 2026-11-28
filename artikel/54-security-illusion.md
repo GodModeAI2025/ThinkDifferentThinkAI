@@ -80,4 +80,4 @@ Praktisch bleiben drei Fragen. Erstens: Was liegt tatsächlich in Reichweite des
 ---
 
 Die ganze Folge: [Security Illusion](https://think-ai.podigee.io/54-security-illusion)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

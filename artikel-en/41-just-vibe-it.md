@@ -87,4 +87,4 @@ Two examples from private life show at the end what the effort is worth: a Phili
 ---
 
 The full episode: [Just vibe IT](https://think-ai.podigee.io/41-just-vibe-it)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

@@ -97,4 +97,4 @@ Der Rest ist Rangliste, und die ändert sich ohnehin schneller, als ein Beschaff
 ---
 
 Die ganze Folge: [China Schock](https://think-ai.podigee.io/51-china-schock)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

@@ -97,4 +97,4 @@ Für die Umsetzung heißt das: Legen Sie für jeden automatisierten Vorgang schr
 ---
 
 Die ganze Folge: [Wer führt hier eigentlich?](https://think-ai.podigee.io/49-wer-fuhrt-hier-eigentlich)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

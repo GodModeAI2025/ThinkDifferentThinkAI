@@ -101,4 +101,4 @@ The same technology, incidentally, sits behind medical diagnostics that saves li
 ---
 
 The full episode: [Dark Side of AI](https://think-ai.podigee.io/42-dark-side-of-ai)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

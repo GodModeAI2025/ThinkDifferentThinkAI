@@ -80,4 +80,4 @@ Wer diese Reihenfolge umdreht, baut die Grenze in eine Textdatei und hofft auf K
 ---
 
 Die ganze Folge: [Personal Assistants](https://think-ai.podigee.io/56-personal-assistants)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

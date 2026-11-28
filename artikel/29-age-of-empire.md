@@ -79,4 +79,4 @@ Für die eigene Umgebung folgt daraus eine einfache Prüfung. Sehen Sie auf eine
 ---
 
 Die ganze Folge: [Age of Agents](https://think-ai.podigee.io/29-age-of-empire)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

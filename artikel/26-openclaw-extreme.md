@@ -75,4 +75,4 @@ Was die Folge darüber hinaus zeigt, gilt allgemeiner. Prompt Injection ist kein
 ---
 
 Die ganze Folge: [OpenClaw](https://think-ai.podigee.io/26-openclaw-extreme)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

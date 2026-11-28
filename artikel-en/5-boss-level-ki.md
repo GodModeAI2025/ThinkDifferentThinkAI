@@ -85,4 +85,4 @@ And for every automated process, define who formulates the intent and who answer
 ---
 
 The full episode: [Boss-Level KI](https://think-ai.podigee.io/5-boss-level-ki)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

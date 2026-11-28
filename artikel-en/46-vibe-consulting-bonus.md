@@ -85,4 +85,4 @@ The advice from the two guests is accordingly unspectacular and correct: take sk
 ---
 
 The full episode: [Vibe Consulting & Bonus](https://think-ai.podigee.io/46-vibe-consulting-bonus)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

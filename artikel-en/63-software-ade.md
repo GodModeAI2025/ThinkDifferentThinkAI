@@ -82,4 +82,4 @@ For individuals with a concrete workflow, a small tool that fits exactly their o
 ---
 
 The full episode: [Reverse engineering with AI: Software Ade](https://think-ai.podigee.io/63-software-ade)
-All episodes with full transcripts: [Think Different. Think AI. Archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. Archive](https://thinkdifferentai.de/)

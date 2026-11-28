@@ -79,4 +79,4 @@ It is not about impressing with as many tokens as possible. It is about defining
 ---
 
 The full episode: [Loop Engineering](https://think-ai.podigee.io/47-loop-engineering)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

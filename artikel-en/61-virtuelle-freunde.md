@@ -64,4 +64,4 @@ In practice that means checking which tasks an avatar should take on and which d
 ---
 
 The full episode: [Virtuelle Freunde](https://think-ai.podigee.io/61-virtuelle-freunde)
-All episodes with full transcripts: [Think Different. Think AI. Archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. Archive](https://thinkdifferentai.de/)

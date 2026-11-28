@@ -83,4 +83,4 @@ Ganz praktisch zeigt die Folge daneben, was heute schon nützlich ist: Claude Co
 ---
 
 Die ganze Folge: [AGI or NOT](https://think-ai.podigee.io/23-agi-or-not)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

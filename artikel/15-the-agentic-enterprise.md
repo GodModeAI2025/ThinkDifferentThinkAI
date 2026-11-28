@@ -87,4 +87,4 @@ Hofmanns Rat an die nächste Generation passt zum Rest: nicht Sozialwissenschaft
 ---
 
 Die ganze Folge: [The Agentic Enterprise](https://think-ai.podigee.io/15-the-agentic-enterprise)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

@@ -77,4 +77,4 @@ Und rechnen Sie die Kosten vollständig. Die Ersparnis in der Produktion ist bek
 ---
 
 Die ganze Folge: [Weihnachtsmagie](https://think-ai.podigee.io/18-weihnachtsmagie)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

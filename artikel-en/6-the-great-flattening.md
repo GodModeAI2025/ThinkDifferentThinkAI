@@ -85,4 +85,4 @@ The episode's conclusion puts it in a nutshell: anyone who does not engage with 
 ---
 
 The full episode: [The Great Flattening](https://think-ai.podigee.io/6-the-great-flattening)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

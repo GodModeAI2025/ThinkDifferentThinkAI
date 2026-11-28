@@ -77,4 +77,4 @@ The difference becomes relevant the moment a single agent is no longer the whole
 ---
 
 The full episode: [Anatomie der KI](https://think-ai.podigee.io/31-anatomie-der-ki)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

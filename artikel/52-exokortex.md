@@ -113,4 +113,4 @@ Und wer ein Gerät kauft, sollte vor der Aufnahmequalität die Schnittstelle pr�
 ---
 
 Die ganze Folge: [EXOKORTEX](https://think-ai.podigee.io/52-exokortex)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

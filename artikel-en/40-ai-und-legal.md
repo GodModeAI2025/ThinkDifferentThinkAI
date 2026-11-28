@@ -99,4 +99,4 @@ And replace case-by-case approvals with guardrails. That is the only route in wh
 ---
 
 The full episode: [AI und LEGAL](https://think-ai.podigee.io/40-ai-und-legal)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

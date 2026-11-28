@@ -85,4 +85,4 @@ The tone of the episode is the model here: no panic about agents hacking everyth
 ---
 
 The full episode: [Agenten, KI und die Zukunft der Softwareentwicklung](https://think-ai.podigee.io/34-agenten-ki-und-die-zukunft-der-softwareentwicklung)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

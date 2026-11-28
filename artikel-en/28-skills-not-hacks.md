@@ -83,4 +83,4 @@ After that the same question applies to every further one: should a colleague be
 ---
 
 The full episode: [Skills Not Hacks!](https://think-ai.podigee.io/28-skills-not-hacks)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

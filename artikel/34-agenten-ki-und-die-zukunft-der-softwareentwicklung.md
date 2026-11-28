@@ -85,4 +85,4 @@ Der Ton der Folge ist dabei das Vorbild: keine Panik vor Agenten, die alles hack
 ---
 
 Die ganze Folge: [Agenten, KI und die Zukunft der Softwareentwicklung](https://think-ai.podigee.io/34-agenten-ki-und-die-zukunft-der-softwareentwicklung)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

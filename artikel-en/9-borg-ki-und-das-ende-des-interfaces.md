@@ -77,4 +77,4 @@ Resistance is not futile. It simply has to be built in rather than expected to a
 ---
 
 The full episode: [Borg KI und das Ende des Interfaces](https://think-ai.podigee.io/9-borg-ki-und-das-ende-des-interfaces)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

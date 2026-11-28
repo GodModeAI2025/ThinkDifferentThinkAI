@@ -83,4 +83,4 @@ Das Fazit der Folge klingt zunächst nicht nach einer KI-Folge und trifft: Wer g
 ---
 
 Die ganze Folge: [AI ADVISORY BOARD](https://think-ai.podigee.io/8-ai-advisory-board)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

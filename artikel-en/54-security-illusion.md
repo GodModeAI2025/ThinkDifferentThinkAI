@@ -80,4 +80,4 @@ In practice three questions remain. First: what is actually within reach of the 
 ---
 
 The full episode: [Security Illusion](https://think-ai.podigee.io/54-security-illusion)
-All episodes with full transcripts: [Think Different. Think AI. Archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. Archive](https://thinkdifferentai.de/)

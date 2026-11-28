@@ -9,7 +9,7 @@ jeweils benannt nach Feed-Position und Episodentitel.
 
 Aus denselben Dateien wird die öffentliche Seite gebaut:
 
-https://godmodeai2025.github.io/ThinkDifferentThinkAI/
+https://thinkdifferentai.de/
 
 ## Wie die Seite ausgeliefert wird
 

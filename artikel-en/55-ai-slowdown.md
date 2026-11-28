@@ -76,4 +76,4 @@ What remains in practice is the counter-calculation: anyone not moving a way of 
 ---
 
 The full episode: [AI SlowDown](https://think-ai.podigee.io/55-ai-slowdown)
-All episodes with full transcripts: [Think Different. Think AI. Archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. Archive](https://thinkdifferentai.de/)

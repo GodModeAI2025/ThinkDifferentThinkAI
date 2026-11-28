@@ -82,4 +82,4 @@ Für Einzelne mit einem konkreten Arbeitsablauf heißt es: Ein kleines Werkzeug,
 ---
 
 Die ganze Folge: [Reverse Engineering mit KI: Software Ade](https://think-ai.podigee.io/63-software-ade)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

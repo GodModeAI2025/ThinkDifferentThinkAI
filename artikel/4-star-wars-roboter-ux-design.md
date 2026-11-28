@@ -93,4 +93,4 @@ Und wenn Sie KI-Spielzeug kaufen: Rechnen Sie damit, dass ein Update die Persön
 ---
 
 Die ganze Folge: [Von Star Wars zu Toy Wars](https://think-ai.podigee.io/4-star-wars-roboter-ux-design)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

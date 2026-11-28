@@ -85,4 +85,4 @@ Und rechnen Sie damit, dass Ihre Sicherheitsupdates als Bauanleitung gelesen wer
 ---
 
 Die ganze Folge: [KI schreibt Code, Menschen prüfen nach !](https://think-ai.podigee.io/11-ki-schreibt-code-menschen-prufen-nach)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

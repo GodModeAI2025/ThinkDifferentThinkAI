@@ -79,4 +79,4 @@ Dass Modelle heute als Menschen durchgehen, ist dabei die am wenigsten überrasc
 ---
 
 Die ganze Folge: [More human than human.](https://think-ai.podigee.io/16-more-human-than-human)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

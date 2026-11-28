@@ -87,4 +87,4 @@ Das ist keine Kritik an der Technik. Es ist die Bedienungsanleitung.
 ---
 
 Die ganze Folge: [AI Easter Eggs](https://think-ai.podigee.io/35-ai-easter-eggs)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

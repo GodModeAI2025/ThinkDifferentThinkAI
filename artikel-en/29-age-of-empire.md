@@ -79,4 +79,4 @@ For your own environment a simple test follows from this. Can you see at a glanc
 ---
 
 The full episode: [Age of Agents](https://think-ai.podigee.io/29-age-of-empire)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

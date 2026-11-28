@@ -60,4 +60,4 @@ Für den Einstieg empfiehlt die Folge keine Großprojekte. Mark erzählt von ein
 ---
 
 Die ganze Folge: [Wissensraum](https://think-ai.podigee.io/62-wissensraum-ki-kontext)
-Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+Alle Folgen mit Volltext-Transkript: [Think Different. Think AI. Archiv](https://thinkdifferentai.de/)

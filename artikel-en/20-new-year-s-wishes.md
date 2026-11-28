@@ -83,4 +83,4 @@ So no wish for a new model, but for better interfaces between human, machine and
 ---
 
 The full episode: [New Year's wishes](https://think-ai.podigee.io/20-new-year-s-wishes)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

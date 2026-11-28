@@ -113,4 +113,4 @@ And anyone buying a device should check the interface before the recording quali
 ---
 
 The full episode: [EXOKORTEX](https://think-ai.podigee.io/52-exokortex)
-All episodes with full transcripts: [Think Different. Think AI. archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. archive](https://thinkdifferentai.de/)

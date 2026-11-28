@@ -80,4 +80,4 @@ In practice, for the next memory project this means planning expiry date and sou
 ---
 
 The full episode: [KI als Denkpartner](https://think-ai.podigee.io/67-ki-als-denkpartner)
-All episodes with full transcripts: [Think Different. Think AI. Archive](https://godmodeai2025.github.io/ThinkDifferentThinkAI/)
+All episodes with full transcripts: [Think Different. Think AI. Archive](https://thinkdifferentai.de/)
