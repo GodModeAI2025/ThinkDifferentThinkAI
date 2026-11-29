@@ -1,15 +1,15 @@
 # Think Different. Think AI.
 
-> Deutschsprachiger Podcast ueber kuenstliche Intelligenz in der Praxis, von Mark Zimmermann und Jens Scharnetzki. Dieses Archiv enthaelt die vollstaendigen Wortprotokolle aller Folgen auf Deutsch und Englisch.
+> Deutschsprachiger Podcast über künstliche Intelligenz in der Praxis, von Mark Zimmermann und Jens Scharnetzki. Dieses Archiv enthält die vollständigen Wortprotokolle aller Folgen auf Deutsch und Englisch.
 
-Folgen: 68 | Sprachen: Deutsch (Original), Englisch (Uebersetzung)
+Folgen: 68 | Sprachen: Deutsch (Original), Englisch (Übersetzung)
 Feed: https://think-ai.podigee.io/feed/mp3
 Podcast: https://think-ai.podigee.io/
 
 ## Hinweise zur Nutzung
 
-- Die Transkripte sind automatisch erstellt und koennen Fehler bei Eigennamen enthalten.
-- Jeder Absatz hat eine Zeitmarke als Anker, zum Beispiel #t-001234 fuer 00:12:34.
+- Die Transkripte sind automatisch erstellt und können Fehler bei Eigennamen enthalten.
+- Jeder Absatz hat eine Zeitmarke als Anker, zum Beispiel #t-001234 für 00:12:34.
 - Beim Zitieren bitte Folgentitel, Datum und Zeitmarke angeben.
 
 ## Folgen

@@ -1339,6 +1339,13 @@ def build(site_dir: Path, repo_root: Path, base_url: str) -> dict:
 
     # ---- Weiterleitungen alter Slugs (nicht in die Sitemap)
     redirects = write_redirects(site_dir, base_url)
+    # Die deutschen Inhalte liegen unter /de/<slug>/ und /blog/, eine Seite /de/
+    # selbst gibt es nicht. Wer die Adresse kuerzt, soll nicht auf einer 404 landen.
+    for pfad, ziel in (("de", f"{base_url}/"), ("de/blog", f"{base_url}/blog/")):
+        quelle = site_dir / pfad / "index.html"
+        if not quelle.exists() or "<title>Weiterleitung</title>" in quelle.read_text(encoding="utf-8"):
+            write(quelle, render_redirect_page(ziel, "de"))
+            redirects.append(f"{pfad}/")
 
     # ---- sitemap.xml
     chunks = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -1363,14 +1370,14 @@ def build(site_dir: Path, repo_root: Path, base_url: str) -> dict:
 
     # ---- llms.txt
     llms = [f"# {SERIES_NAME}", "",
-            "> Deutschsprachiger Podcast ueber kuenstliche Intelligenz in der Praxis, "
-            "von Mark Zimmermann und Jens Scharnetzki. Dieses Archiv enthaelt die "
-            "vollstaendigen Wortprotokolle aller Folgen auf Deutsch und Englisch.", "",
-            f"Folgen: {len(episodes)} | Sprachen: Deutsch (Original), Englisch (Uebersetzung)",
+            "> Deutschsprachiger Podcast über künstliche Intelligenz in der Praxis, "
+            "von Mark Zimmermann und Jens Scharnetzki. Dieses Archiv enthält die "
+            "vollständigen Wortprotokolle aller Folgen auf Deutsch und Englisch.", "",
+            f"Folgen: {len(episodes)} | Sprachen: Deutsch (Original), Englisch (Übersetzung)",
             f"Feed: {FEED_URL}", f"Podcast: {SERIES_URL}", "",
             "## Hinweise zur Nutzung", "",
-            "- Die Transkripte sind automatisch erstellt und koennen Fehler bei Eigennamen enthalten.",
-            "- Jeder Absatz hat eine Zeitmarke als Anker, zum Beispiel #t-001234 fuer 00:12:34.",
+            "- Die Transkripte sind automatisch erstellt und können Fehler bei Eigennamen enthalten.",
+            "- Jeder Absatz hat eine Zeitmarke als Anker, zum Beispiel #t-001234 für 00:12:34.",
             "- Beim Zitieren bitte Folgentitel, Datum und Zeitmarke angeben.", "",
             "## Folgen", ""]
     for ep in reversed(episodes):
