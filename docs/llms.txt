@@ -2,7 +2,7 @@
 
 > Deutschsprachiger Podcast ueber kuenstliche Intelligenz in der Praxis, von Mark Zimmermann und Jens Scharnetzki. Dieses Archiv enthaelt die vollstaendigen Wortprotokolle aller Folgen auf Deutsch und Englisch.
 
-Folgen: 67 | Sprachen: Deutsch (Original), Englisch (Uebersetzung)
+Folgen: 68 | Sprachen: Deutsch (Original), Englisch (Uebersetzung)
 Feed: https://think-ai.podigee.io/feed/mp3
 Podcast: https://think-ai.podigee.io/
 
@@ -14,6 +14,7 @@ Podcast: https://think-ai.podigee.io/
 
 ## Folgen
 
+- [Menschen und KI](https://thinkdifferentai.de/de/68-menschen-und-ki/), 2026-11-27
 - [KI als Denkpartner](https://thinkdifferentai.de/de/67-ki-als-denkpartner/), 2026-11-21
 - [Token Budget](https://thinkdifferentai.de/de/66-token-budget/), 2026-11-14
 - [Sicherheitsversprechen](https://thinkdifferentai.de/de/65-sicherheitsversprechen/), 2026-11-08
@@ -86,6 +87,7 @@ Podcast: https://think-ai.podigee.io/
 
 Je Folge ein redaktioneller Fachartikel, sachlich und eingeordnet. Das sind eingeordnete Texte, keine Wortprotokolle.
 
+- [Menschen und KI: Wer nicht einsteigt und wer nicht mehr aussteigt](https://thinkdifferentai.de/blog/68-menschen-und-ki/)
 - [KI als Denkpartner: Das Gedächtnis macht aus Vermutungen Fakten](https://thinkdifferentai.de/blog/67-ki-als-denkpartner/)
 - [Token-Budgets: Wer viel verbraucht, hat noch nichts geliefert](https://thinkdifferentai.de/blog/66-token-budget/)
 - [Agenten ohne Besitzer: Warum KI-Sicherheit an alten Aufgaben scheitert](https://thinkdifferentai.de/blog/65-sicherheitsversprechen/)
