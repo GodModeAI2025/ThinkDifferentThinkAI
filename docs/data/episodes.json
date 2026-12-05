@@ -1,9 +1,9 @@
 {
   "feedUrl": "https://think-ai.podigee.io/feed/mp3",
   "generatedAt": "",
-  "episodeCount": 68,
-  "availableTranscriptCount": 68,
-  "availableEnglishTranscriptCount": 68,
+  "episodeCount": 69,
+  "availableTranscriptCount": 69,
+  "availableEnglishTranscriptCount": 69,
   "episodes": [
     {
       "index": 1,
@@ -1702,6 +1702,31 @@
         "en": {
           "available": true,
           "path": "transkripte-en/068 - Menschen und KI.md"
+        }
+      }
+    },
+    {
+      "index": 69,
+      "title": "Crypto Panic",
+      "published": "Sat, 05 Dec 2026 09:52:29 +0000",
+      "duration": "2715",
+      "pageUrl": "https://think-ai.podigee.io/69-crypto-panic",
+      "embedUrl": "https://think-ai.podigee.io/69-crypto-panic/embed?context=external",
+      "imageUrl": "https://images.podigee-cdn.net/0x,sPNdg04b72JyQKpaw_sIgzqTS0ADIFAy0h5gZkAwUziQ=/https://main.podigee-cdn.net/uploads/u73317/baebaba9-3680-4547-ad73-b75570305524.jpg",
+      "audioUrl": "https://audio.podigee-cdn.net/2669565-m-e560164382c8b907ecdb0650c366dc21.mp3?source=feed",
+      "description": "Wenn KI Matheprobleme löst: Warum Verschlüsselung, Bitcoin und digitale Identität jetzt unter Druck geraten\nIm März 1956 schrieb Kurt Gödel einen Brief an den schwer erkrankten John von Neumann. Nach den Genesungswünschen kam er schnell zur Mathematik: Fände eine Maschine Beweise nicht durch bloßes Probieren, sondern in wenigen Schritten, dann ließe sich die Denkarbeit des Mathematikers bei Ja-oder-Nein-Fragen vollständig ersetzen, bis auf das Aufstellen der Axiome. Nebenbei fragte er, wie schnell sich eigentlich feststellen lässt, ob eine Zahl eine Primzahl ist. Eine Antwort von Neumanns ist nicht überliefert. Aus der Frage wurde später das P-NP-Problem, und siebzig Jahre danach ist sie keine Gedankenspielerei mehr.\n\nVorher aber der Urlaub. Jens ist zurück von der grünen Insel, und seine Irland-Reise hat er mit Gemini und ChatGPT geplant: Routen, Pubs, Hotels und Restaurants, die zu den eigenen Vorlieben passen. Überrascht hat ihn der proaktive Agent in ChatGPT, der ihm fürs Wochenende in Köln ein Konzert samt Weihnachtsmarkt vorschlug, das er tatsächlich schon gebucht hatte. Mark erzählt von seinen Teamkollegen bei Perplexity, die auf einem Mac mini mit Zugriff auf Mail, Kalender und Adressbuch arbeiten. Einer davon hat für einen Servicefall beim Hersteller des Wäschetrockners selbst angerufen, einen Termin vereinbart und die Fahrtzeit mit der Straßenbahn gleich mit eingeplant.\n\nZurück in die Gegenwart. In den letzten Wochen hat KI mathematische Probleme gelöst, an denen sich Fachleute über Jahrzehnte die Zähne ausgebissen haben, und die Kurve der gelösten Aufgaben zeigt steil nach oben. Für Jens ist das zunächst eine gute Nachricht: Wer komplexe Berechnungen schneller lösen kann, kommt bei Forschung, Medizin und Technik schneller voran. Dazu kommt, dass manche Lösung schneller da ist, als Menschen verstehen, warum sie stimmt.\n\nDie Kehrseite: Verschlüsselung beruht auf genau den Primzahlen, nach denen Gödel fragte. Die klassischen Verfahren setzen darauf, dass sich das Produkt zweier großer Primzahlen mit normalen Rechnern nicht in vertretbarer Zeit zerlegen lässt. Bisher galten Quantencomputer als die große Gefahr, mit einem Zeithorizont um 2035. Jetzt warnen unter anderem Elon Musk, der Chef von Cloudflare und die NSA, dass KI auf klassischer Hardware schneller ans Ziel kommen könnte, und der Zeitpunkt für den Umstieg rückt deutlich näher. Geknackt ist zum Zeitpunkt der Aufnahme noch nichts. Am Kryptomarkt ist trotzdem Unruhe zu spüren, Bitcoin hat in einer Woche deutlich verloren.\n\nEs geht dabei um mehr als um geheime Nachrichten. Digitale Signaturen belegen, dass ich der Kunde meiner Bank bin, dass ein Software-Update echt ist und dass eine Zahlung am EC-Terminal stimmt. Bisher half ein längerer Schlüssel. Jetzt müssen die Schlösser selbst getauscht werden, hin zur Post-Quanten-Kryptografie mit Gitterverfahren. Anschaulich wird das mit einem Weinberg im Nebel, in dem man den nächsten Pfahl finden soll, nur mit Hunderten von Dimensionen statt zwei. Eine Bank kann ihr Verfahren über Nacht umstellen, ein verteiltes System wie Bitcoin braucht dafür die Einigung einer weltweiten Gemeinschaft. Und wer heute verschlüsselte Daten speichert, könnte sie später rückwirkend lesen.\n\nZum Schluss der Blick nach vorn: ein neues Modell von Amazon, das kleine Bonsai-Modell, das lokal auf dem iPhone läuft, und der Plan, das eigene Second Brain über Weihnachten auf dem Mac mini auszubauen, damit private Daten zu Hause bleiben. Dazu eine kleine Neuigkeit: Ollama lässt sich jetzt an die Oberflächen von ChatGPT und Claude anbinden. Eine Weihnachtspause gibt es übrigens nicht, die nächste Folge kommt noch in diesem Jahr.\n\nThink Different. Think AI. mit Mark Zimmermann und Jens Scharnetzki.\n\nHören: Apple, Spotify, YouTube, RSS\nhttps://think-ai.podigee.io\n\nNeue Folge zuerst im WhatsApp-Kanal\nhttps://whatsapp.com/channel/0029VbDJ4ZlGufIrpquad004\n\nWenn euch die Folge was gebracht hat: einmal bei Apple bewerten. Das entscheidet, ob jemand Neues uns findet.\nhttps://podcasts.apple.com/de/podcast/think-different-think-ai/id1828021699\n\nFeedback und Gäste: über die Show-Seite.",
+      "transcriptAvailable": true,
+      "transcriptPath": "transkripte/069 - Crypto Panic.md",
+      "englishTranscriptAvailable": true,
+      "englishTranscriptPath": "transkripte-en/069 - Crypto Panic.md",
+      "transcripts": {
+        "de": {
+          "available": true,
+          "path": "transkripte/069 - Crypto Panic.md"
+        },
+        "en": {
+          "available": true,
+          "path": "transkripte-en/069 - Crypto Panic.md"
         }
       }
     }

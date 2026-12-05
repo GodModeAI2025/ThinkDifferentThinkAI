@@ -119,7 +119,7 @@ TOPICS = [
         "name": "KI-Sicherheit",
         "intro": "Prompt Injection, Voice Cloning, Exploits aus Sicherheitspatches: Was passiert, wenn "
                  "man einem Modell Rechte gibt, und wie Angriffe darauf konkret aussehen.",
-        "keywords": ["prompt injection", "voice cloning", "deepfake", "exploit", "schadsoftware", "malware", "angriffsflaeche", "angriffsfläche", "ceo-fraud", "social engineering", "darknet", "sandbox", "threat model", "pentest", "backdoor", "sicherheitsluecke", "sicherheitslücke", "phishing", "betrug"],
+        "keywords": ["prompt injection", "voice cloning", "deepfake", "exploit", "schadsoftware", "malware", "angriffsflaeche", "angriffsfläche", "ceo-fraud", "social engineering", "darknet", "sandbox", "threat model", "pentest", "backdoor", "sicherheitsluecke", "sicherheitslücke", "phishing", "betrug", "verschlüsselung", "kryptografie", "post-quanten"],
     },
     {
         "slug": "automatisierung-und-tools",
