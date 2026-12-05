@@ -817,10 +817,28 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/68-menschen-und-ki/"/>
   </url>
   <url>
+    <loc>https://thinkdifferentai.de/de/69-crypto-panic/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/de/69-crypto-panic/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/69-crypto-panic/"/>
+  </url>
+  <url>
+    <loc>https://thinkdifferentai.de/en/69-crypto-panic/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/de/69-crypto-panic/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/69-crypto-panic/"/>
+  </url>
+  <url>
     <loc>https://thinkdifferentai.de/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/blog/"/>
+  </url>
+  <url>
+    <loc>https://thinkdifferentai.de/blog/69-crypto-panic/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/blog/69-crypto-panic/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/blog/69-crypto-panic/"/>
   </url>
   <url>
     <loc>https://thinkdifferentai.de/blog/68-menschen-und-ki/</loc>
@@ -1232,9 +1250,15 @@
   </url>
   <url>
     <loc>https://thinkdifferentai.de/en/blog/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/blog/"/>
+  </url>
+  <url>
+    <loc>https://thinkdifferentai.de/en/blog/69-crypto-panic/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/blog/69-crypto-panic/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/blog/69-crypto-panic/"/>
   </url>
   <url>
     <loc>https://thinkdifferentai.de/en/blog/68-menschen-und-ki/</loc>
@@ -1886,13 +1910,13 @@
   </url>
   <url>
     <loc>https://thinkdifferentai.de/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/"/>
   </url>
   <url>
     <loc>https://thinkdifferentai.de/en/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/"/>
   </url>
