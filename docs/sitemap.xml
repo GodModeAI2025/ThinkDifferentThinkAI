@@ -829,10 +829,28 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/69-crypto-panic/"/>
   </url>
   <url>
+    <loc>https://thinkdifferentai.de/de/70-handmaide/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/de/70-handmaide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/70-handmaide/"/>
+  </url>
+  <url>
+    <loc>https://thinkdifferentai.de/en/70-handmaide/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/de/70-handmaide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/70-handmaide/"/>
+  </url>
+  <url>
     <loc>https://thinkdifferentai.de/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/blog/"/>
+  </url>
+  <url>
+    <loc>https://thinkdifferentai.de/blog/70-handmaide/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/blog/70-handmaide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/blog/70-handmaide/"/>
   </url>
   <url>
     <loc>https://thinkdifferentai.de/blog/69-crypto-panic/</loc>
@@ -1250,9 +1268,15 @@
   </url>
   <url>
     <loc>https://thinkdifferentai.de/en/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/blog/"/>
+  </url>
+  <url>
+    <loc>https://thinkdifferentai.de/en/blog/70-handmaide/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/blog/70-handmaide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/blog/70-handmaide/"/>
   </url>
   <url>
     <loc>https://thinkdifferentai.de/en/blog/69-crypto-panic/</loc>
@@ -1769,6 +1793,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/guests/maximilian-hermann/"/>
   </url>
   <url>
+    <loc>https://thinkdifferentai.de/gaeste/michael-bister/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/gaeste/michael-bister/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/guests/michael-bister/"/>
+  </url>
+  <url>
     <loc>https://thinkdifferentai.de/gaeste/prof-dr-volker-gruhn/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/gaeste/prof-dr-volker-gruhn/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/guests/prof-dr-volker-gruhn/"/>
@@ -1889,6 +1918,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/guests/maximilian-hermann/"/>
   </url>
   <url>
+    <loc>https://thinkdifferentai.de/en/guests/michael-bister/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/gaeste/michael-bister/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/guests/michael-bister/"/>
+  </url>
+  <url>
     <loc>https://thinkdifferentai.de/en/guests/prof-dr-volker-gruhn/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/gaeste/prof-dr-volker-gruhn/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/guests/prof-dr-volker-gruhn/"/>
@@ -1910,13 +1944,13 @@
   </url>
   <url>
     <loc>https://thinkdifferentai.de/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/"/>
   </url>
   <url>
     <loc>https://thinkdifferentai.de/en/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/"/>
   </url>

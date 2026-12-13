@@ -1,9 +1,9 @@
 {
   "feedUrl": "https://think-ai.podigee.io/feed/mp3",
   "generatedAt": "",
-  "episodeCount": 69,
-  "availableTranscriptCount": 69,
-  "availableEnglishTranscriptCount": 69,
+  "episodeCount": 70,
+  "availableTranscriptCount": 70,
+  "availableEnglishTranscriptCount": 70,
   "episodes": [
     {
       "index": 1,
@@ -1727,6 +1727,31 @@
         "en": {
           "available": true,
           "path": "transkripte-en/069 - Crypto Panic.md"
+        }
+      }
+    },
+    {
+      "index": 70,
+      "title": "HandmAIde",
+      "published": "Sun, 13 Dec 2026 08:00:00 +0000",
+      "duration": "4486",
+      "pageUrl": "https://think-ai.podigee.io/70-handmaide",
+      "embedUrl": "https://think-ai.podigee.io/70-handmaide/embed?context=external",
+      "imageUrl": "https://images.podigee-cdn.net/0x,sWfsVFueXlC_oj4eo0BvweCwPuETCKUQrRuPUIxLRO5c=/https://main.podigee-cdn.net/uploads/u73317/93c12196-12a9-48ce-9b01-d33dfcfe1135.jpg",
+      "audioUrl": "https://audio.podigee-cdn.net/2672193-m-95d64ff6caa2a89b7b851b05977d7cc6.mp3?source=feed",
+      "description": "KI in der Gaming-Branche: vom vierarmigen T-Rex bis zum Roman mit KI\nIst etwas weniger wert, wenn es nicht von Hand gemacht ist? Mark und Jens haben Micha zu Gast, der seit 25 Jahren Gaming und Marketing zusammenbringt, früher bei Giga moderiert und in der Redaktion gearbeitet hat und das Buch „Wir müssen was mit eSport machen\" geschrieben hat. Bevor es um KI geht, wird es nostalgisch: World of Warcraft, Giga als Twitch der frühen 2000er, gepimpte DVD-Brenner und der erste Gaming-PC von Marks Sohn.\n\nMicha hat in einer Masterclass in einem Kölner Verlagshaus Browsergames mit Claude bauen lassen. Die Gruppe beantwortet 15 Fragen zu Welt, Figur, Ziel und Stil, daraus wird ein Prompt, und kurz darauf liegt eine spielbare HTML-Datei da. Spaß machen die Spiele vielleicht drei Minuten. Hängen bleibt der Moment, in dem dem T-Rex plötzlich vier Arme wachsen, weil jemand aus der letzten Reihe genau diese Idee hatte.\n\nUnd was ist mit KI-Slop? Die drei trennen zwischen der Spiele-KI, die seit Pac-Man Gegner steuert und die alle haben wollen, und generativer KI für Grafiken, Sounds und Welten, über die gestritten wird. Micha fragt, warum unter einem Bild „mit KI generiert\" stehen soll, wo nie jemand „mit Photoshop bearbeitet\" daruntergeschrieben hat. Er rechnet damit, dass die Studios KI nutzen werden, schon aus wirtschaftlichen Gründen. Dazu kommen NPCs, die frei antworten und sich nicht mehr wiederholen, mit der Folge, dass dafür niemand mehr Texte einspricht.\n\nAußerdem geht es ums Arbeiten mit KI ohne Fachvokabular. Micha hat lange nicht gewusst, was ein Agent sein soll, und dann gemerkt, dass er längst damit arbeitet. Er erzählt von einem Eventprojekt, das er über Discord, einen Bot, eine Excel-Datei und ein eigenes Dashboard organisiert, und von einer eigenen Poker-Website. Jens glaubt, dass wir für die Zusammenarbeit mit KI mehr Oberflächen sehen werden, die wie Spiele aussehen, weil die komplizierte Dinge zugänglich machen.\n\nZum Schluss der Roman. Michas erster Versuch mit ChatGPT war nach drei Seiten eine Katastrophe aus Wiederholungen. Beim zweiten Anlauf hat er Figuren mit Lebensläufen angelegt, Schauplätze in Köln beschrieben und Kapitel für Kapitel im Sparring überarbeitet. Veröffentlicht hat er das Buch über Amazon, beworben lange nicht, aus Sorge, sich rechtfertigen zu müssen. Wem gehört eine Geschichte, wenn die KI die Worte aufs Papier bringt, die Ideen aber nicht von ihr stammen?\n\nGast: Michael („Micha\"), Gaming und Marketing, früher Giga\n\nThink Different. Think AI. mit Mark Zimmermann und Jens Scharnetzki.\n\nHören: Apple, Spotify, YouTube, RSS\nhttps://think-ai.podigee.io\n\nTranskripte und Artikel zu allen Folgen\nhttps://thinkdifferentai.de\n\nNeue Folge zuerst im WhatsApp-Kanal\nhttps://whatsapp.com/channel/0029VbDJ4ZlGufIrpquad004\n\nWenn euch die Folge was gebracht hat: einmal bei Apple bewerten. Das entscheidet, ob jemand Neues uns findet.\nhttps://podcasts.apple.com/de/podcast/think-different-think-ai/id1828021699\n\nFeedback und Gäste: über die Show-Seite.",
+      "transcriptAvailable": true,
+      "transcriptPath": "transkripte/070 - HandmAIde.md",
+      "englishTranscriptAvailable": true,
+      "englishTranscriptPath": "transkripte-en/070 - HandmAIde.md",
+      "transcripts": {
+        "de": {
+          "available": true,
+          "path": "transkripte/070 - HandmAIde.md"
+        },
+        "en": {
+          "available": true,
+          "path": "transkripte-en/070 - HandmAIde.md"
         }
       }
     }
