@@ -75,3 +75,7 @@ anderem aus dem Podcastnamen „Singdefin, Sing.K.I.". Die englischen Transkript
 
 Nach dem Nachziehen die beiden Build-Befehle oben laufen lassen, sonst ändert sich online
 nichts.
+
+## Lizenz
+
+Privates Forschungs- und Schulungsprojekt. Für den eigenen Website-Code und die Skripte gilt die [MIT-Lizenz](LICENSE). Rechte an Podcastfolgen, Stimmen, Transkripten, Übersetzungen und sonstigen Medien bleiben davon unberührt.
