@@ -1,9 +1,9 @@
 {
   "feedUrl": "https://think-ai.podigee.io/feed/mp3",
   "generatedAt": "",
-  "episodeCount": 70,
-  "availableTranscriptCount": 70,
-  "availableEnglishTranscriptCount": 70,
+  "episodeCount": 71,
+  "availableTranscriptCount": 71,
+  "availableEnglishTranscriptCount": 71,
   "episodes": [
     {
       "index": 1,
@@ -1752,6 +1752,31 @@
         "en": {
           "available": true,
           "path": "transkripte-en/070 - HandmAIde.md"
+        }
+      }
+    },
+    {
+      "index": 71,
+      "title": "Kino auf Token",
+      "published": "Sat, 19 Dec 2026 10:14:00 +0000",
+      "duration": "2897",
+      "pageUrl": "https://think-ai.podigee.io/71-kino-auf-token",
+      "embedUrl": "https://think-ai.podigee.io/71-kino-auf-token/embed?context=external",
+      "imageUrl": "https://images.podigee-cdn.net/0x,shyIJpDKqdAwSB0_wtb4gEUv0X09gfPb-E_l0tVojHW4=/https://main.podigee-cdn.net/uploads/u73317/e4b306ba-10a6-4a19-8b9f-0e924f4e6bb2.png",
+      "audioUrl": "https://audio.podigee-cdn.net/2676082-m-2d373b037060a7868bcb03f658a0aaf2.mp3?source=feed",
+      "description": "KI-Videos vom Storyboard bis zum Schnitt: Workflow, Tools und was die Tokens kosten\nMark und Jens sprechen über KI-Videos, die kurz vor Weihnachten als Geschenk entstehen. Am Anfang steht die Frage, wie weit die Videomodelle heute sind und welche Tools sich lohnen. Genannt werden unter anderem Seedance, Kling und Minimax, dazu Krea als Oberfläche, in der Claude die Arbeit steuert.\n\nDer Schwerpunkt liegt auf dem Workflow. Einzelne Clips sind schnell gemacht, aber aus vielen Clips entsteht erst dann ein Ganzes, wenn Bilder und Übergänge zusammenpassen. Mark erklärt, wie er mit Startbildern arbeitet, die aus dem Endbild des vorherigen Clips entstehen, und warum ein Storyboard die Zahl der Renderläufe senkt. Bei Bildmodellen kommt Nano Banana von Google zur Sprache, mit dem sich Bilder und Texte in Bildern gezielt ändern lassen.\n\nDer zweite Teil dreht sich um Kosten. Ein Videoclip frisst viele Tokens, und wer einen Clip nach dem anderen neu rendert, weil ihm der Schnitt nicht gefällt, zahlt doppelt. Mark nennt einen Richtwert für einen zehnminütigen Clip, der Ausgang ist aber sein eigener Eindruck und nicht gemessen.\n\nKapitel:\n\n00:00 — Begrüßung und Anlass: Weihnachtsvideos\n01:00 — Stand der KI-Videogenerierung\n02:20 — Modelle: Seedance, Kling, Minimax\n04:17 — Bildmodelle: Nano Banana\n07:00 — Referenzobjekte und Konsistenz\n12:28 — Storyboard als Eingabe\n18:39 — One-Shot-Clips und ihre Grenzen\n20:02 — Startbild aus dem Endbild des Clips davor\n26:07 — Gesamtkunst statt Einzelclips\n31:02 — Storyboard mit beschriebenen Szenen\n36:02 — Drehbuch, Storyboard, Motion-Storyboard\n38:08 — Tokenwert und Kosten eines Clips\n42:11 — Schnitt in Final Cut per Computer-Use\n46:21 — Ausblick und Verabschiedung\n\nThink Different. Think AI. mit Mark Zimmermann und Jens Scharnetzki.\n\nHören: Apple, Spotify, YouTube, RSS\nhttps://think-ai.podigee.io\n\nTranskripte und Artikel zu allen Folgen\nhttps://thinkdifferentai.de\n\nNeue Folge zuerst im WhatsApp-Kanal\nhttps://whatsapp.com/channel/0029VbDJ4ZlGufIrpquad004\n\nWenn euch die Folge was gebracht hat: einmal bei Apple bewerten. Das entscheidet, ob jemand Neues uns findet.\nhttps://podcasts.apple.com/de/podcast/think-different-think-ai/id1828021699\n\nFeedback und Gäste: über die Show-Seite.",
+      "transcriptAvailable": true,
+      "transcriptPath": "transkripte/071 - Kino auf Token.md",
+      "englishTranscriptAvailable": true,
+      "englishTranscriptPath": "transkripte-en/071 - Kino auf Token.md",
+      "transcripts": {
+        "de": {
+          "available": true,
+          "path": "transkripte/071 - Kino auf Token.md"
+        },
+        "en": {
+          "available": true,
+          "path": "transkripte-en/071 - Kino auf Token.md"
         }
       }
     }
