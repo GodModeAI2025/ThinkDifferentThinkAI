@@ -21,7 +21,7 @@ Seventy years on, this is no longer a thought experiment. In episode 69 Jens and
 > - AI has recently solved mathematical problems that experts worked on for decades, and the curve of solved problems is pointing steeply upwards.
 > - Classical encryption relies on the fact that the product of two large primes cannot be factored in reasonable time. Until now only the quantum computer was considered a threat.
 > - Warnings from security agencies and large providers are bringing the switch to post-quantum cryptography forward considerably. Nothing has been broken so far.
-> - It is not only about secret messages but about digital signatures: bank accounts, software updates, the card terminal.
+> - Beyond secret messages, the main exposure is digital signatures: bank accounts, software updates, the card terminal.
 > - A bank can swap its method quickly. A distributed system like Bitcoin needs a worldwide community to agree first.
 
 ## Mathematics on a weekly schedule

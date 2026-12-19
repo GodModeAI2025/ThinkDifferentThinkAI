@@ -21,7 +21,7 @@ Siebzig Jahre danach ist das kein Gedankenspiel mehr. In Folge 69 sprechen Jens 
 > - KI löst seit Kurzem mathematische Probleme, an denen Fachleute jahrzehntelang gearbeitet haben, und die Kurve der gelösten Aufgaben zeigt steil nach oben.
 > - Klassische Verschlüsselung beruht darauf, dass sich das Produkt zweier großer Primzahlen nicht in vertretbarer Zeit zerlegen lässt. Bisher galt nur der Quantencomputer als Bedrohung.
 > - Warnungen von Sicherheitsbehörden und großen Anbietern ziehen den Umstieg auf Post-Quanten-Kryptografie deutlich vor. Geknackt ist bisher nichts.
-> - Betroffen sind nicht nur geheime Nachrichten, sondern digitale Signaturen: Bankkonto, Software-Updates, das EC-Terminal.
+> - Betroffen sind neben geheimen Nachrichten vor allem digitale Signaturen: Bankkonto, Software-Updates, das EC-Terminal.
 > - Eine Bank kann ihr Verfahren schnell tauschen. Ein verteiltes System wie Bitcoin braucht dafür die Einigung einer weltweiten Gemeinschaft.
 
 ## Mathematik im Wochentakt
