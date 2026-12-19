@@ -841,10 +841,28 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/70-handmaide/"/>
   </url>
   <url>
+    <loc>https://thinkdifferentai.de/de/71-kino-auf-token/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/de/71-kino-auf-token/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/71-kino-auf-token/"/>
+  </url>
+  <url>
+    <loc>https://thinkdifferentai.de/en/71-kino-auf-token/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/de/71-kino-auf-token/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/71-kino-auf-token/"/>
+  </url>
+  <url>
     <loc>https://thinkdifferentai.de/blog/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/blog/"/>
+  </url>
+  <url>
+    <loc>https://thinkdifferentai.de/blog/71-kino-auf-token/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/blog/71-kino-auf-token/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/blog/71-kino-auf-token/"/>
   </url>
   <url>
     <loc>https://thinkdifferentai.de/blog/70-handmaide/</loc>
@@ -1268,9 +1286,15 @@
   </url>
   <url>
     <loc>https://thinkdifferentai.de/en/blog/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/blog/"/>
+  </url>
+  <url>
+    <loc>https://thinkdifferentai.de/en/blog/71-kino-auf-token/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/blog/71-kino-auf-token/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/blog/71-kino-auf-token/"/>
   </url>
   <url>
     <loc>https://thinkdifferentai.de/en/blog/70-handmaide/</loc>
@@ -1944,13 +1968,13 @@
   </url>
   <url>
     <loc>https://thinkdifferentai.de/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/"/>
   </url>
   <url>
     <loc>https://thinkdifferentai.de/en/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/"/>
   </url>
