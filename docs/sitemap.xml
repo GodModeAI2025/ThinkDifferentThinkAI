@@ -853,10 +853,28 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/71-kino-auf-token/"/>
   </url>
   <url>
+    <loc>https://thinkdifferentai.de/de/72-ki-statt-elektroschrott/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/de/72-ki-statt-elektroschrott/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/72-ki-statt-elektroschrott/"/>
+  </url>
+  <url>
+    <loc>https://thinkdifferentai.de/en/72-ki-statt-elektroschrott/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/de/72-ki-statt-elektroschrott/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/72-ki-statt-elektroschrott/"/>
+  </url>
+  <url>
     <loc>https://thinkdifferentai.de/blog/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/blog/"/>
+  </url>
+  <url>
+    <loc>https://thinkdifferentai.de/blog/72-ki-statt-elektroschrott/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/blog/72-ki-statt-elektroschrott/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/blog/72-ki-statt-elektroschrott/"/>
   </url>
   <url>
     <loc>https://thinkdifferentai.de/blog/71-kino-auf-token/</loc>
@@ -1286,9 +1304,15 @@
   </url>
   <url>
     <loc>https://thinkdifferentai.de/en/blog/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/blog/"/>
+  </url>
+  <url>
+    <loc>https://thinkdifferentai.de/en/blog/72-ki-statt-elektroschrott/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/blog/72-ki-statt-elektroschrott/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/blog/72-ki-statt-elektroschrott/"/>
   </url>
   <url>
     <loc>https://thinkdifferentai.de/en/blog/71-kino-auf-token/</loc>
@@ -1968,13 +1992,13 @@
   </url>
   <url>
     <loc>https://thinkdifferentai.de/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/"/>
   </url>
   <url>
     <loc>https://thinkdifferentai.de/en/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://thinkdifferentai.de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://thinkdifferentai.de/en/"/>
   </url>
