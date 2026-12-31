@@ -30,9 +30,9 @@ translated_at: "2026-12-26T11:20:48Z"
 ## Beschreibung
 
 Haushaltsgeräte, Router und Brillen
-Mark und Jens sprechen über Geräte unter dem Weihnachtsbaum und das, was die Hersteller daran verdienen. Am Anfang steht die Frage, warum ein Fernseher aus derselben Serie so wenig über die Funktionen verrät, die er wirklich hat, und wie weit Abos bei Haushaltsgeräten gehen. Die Hosts nennen dabei keine konkreten Marken, sondern beschreiben das Muster.
+Mark und Jens sprechen über Geräte unter dem Weihnachtsbaum und das, was die Hersteller daran verdienen. Am Anfang steht die Frage, warum ein Fernseher aus derselben Serie so wenig über die Funktionen verrät, die er wirklich hat, und wie weit Abos bei Haushaltsgeräten gehen.
 
-Der Hauptteil dreht sich um KI als Werkzeug, um Schnittstellen alter oder geschlossener Geräte zu verstehen und selbst anzusprechen. Jens berichtet, wie er einen Router mit Hilfe von KI auf Schwachstellen prüft. Mark erzählt von einem E-Book-Reader, auf dem sich ein Coding-Agent einrichten lässt, und von einer Brille, deren Anzeige weiter reicht, als der Hersteller vorgibt. Dazu kommt die Frage, wo die Grenze zwischen Reparatur, Experiment und Sicherheitsrisiko liegt.
+Der Hauptteil dreht sich um KI als Werkzeug, um Schnittstellen alter oder geschlossener Geräte zu verstehen und selbst anzusprechen. Mark berichtet, wie er einen Router mit Hilfe von KI auf Schwachstellen prüft. Außerdem erzählt er von einem E-Book-Reader, auf dem sich ein Coding-Agent einrichten lässt, und von einer Brille, deren Anzeige weiter reicht, als der Hersteller vorgibt. Dazu kommt die Frage, wo die Grenze zwischen Reparatur, Experiment und Sicherheitsrisiko liegt.
 
 Zum Schluss geht es um WLAN-Sensorik. Aus den Funksignalen im Raum lassen sich Bewegungen erschließen, ohne dass eine Kamera im Spiel ist. Die Folge endet mit der Frage, was man mit alten Geräten sonst noch anfangen könnte, statt sie wegzuwerfen.
 
