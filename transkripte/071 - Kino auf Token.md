@@ -27,9 +27,9 @@ transcribed_at: "2026-12-19T11:18:46+00:00"
 KI-Videos vom Storyboard bis zum Schnitt: Workflow, Tools und was die Tokens kosten
 Mark und Jens sprechen über KI-Videos, die kurz vor Weihnachten als Geschenk entstehen. Am Anfang steht die Frage, wie weit die Videomodelle heute sind und welche Tools sich lohnen. Genannt werden unter anderem Seedance, Kling und Minimax, dazu Krea als Oberfläche, in der Claude die Arbeit steuert.
 
-Der Schwerpunkt liegt auf dem Workflow. Einzelne Clips sind schnell gemacht, aber aus vielen Clips entsteht erst dann ein Ganzes, wenn Bilder und Übergänge zusammenpassen. Mark erklärt, wie er mit Startbildern arbeitet, die aus dem Endbild des vorherigen Clips entstehen, und warum ein Storyboard die Zahl der Renderläufe senkt. Bei Bildmodellen kommt Nano Banana von Google zur Sprache, mit dem sich Bilder und Texte in Bildern gezielt ändern lassen.
+Der Schwerpunkt liegt auf dem Workflow. Einzelne Clips sind schnell gemacht, aber aus vielen Clips entsteht erst dann ein Ganzes, wenn Bilder und Übergänge zusammenpassen. Jens erklärt, wie er mit Startbildern arbeitet, die aus dem Endbild des vorherigen Clips entstehen, und warum ein Storyboard die Zahl der Renderläufe senkt. Bei Bildmodellen kommt Nano Banana von Google zur Sprache, mit dem sich Bilder und Texte in Bildern gezielt ändern lassen.
 
-Der zweite Teil dreht sich um Kosten. Ein Videoclip frisst viele Tokens, und wer einen Clip nach dem anderen neu rendert, weil ihm der Schnitt nicht gefällt, zahlt doppelt. Mark nennt einen Richtwert für einen zehnminütigen Clip, der Ausgang ist aber sein eigener Eindruck und nicht gemessen.
+Der zweite Teil dreht sich um Kosten. Ein Videoclip frisst viele Tokens, und wer einen Clip nach dem anderen neu rendert, weil ihm der Schnitt nicht gefällt, zahlt doppelt. Jens nennt einen Richtwert für einen zehnminütigen Clip, der Ausgang ist aber sein eigener Eindruck und nicht gemessen.
 
 Kapitel:
 
