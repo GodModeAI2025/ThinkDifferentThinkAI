@@ -2,7 +2,7 @@
 
 > Deutschsprachiger Podcast über künstliche Intelligenz in der Praxis, von Mark Zimmermann und Jens Scharnetzki. Dieses Archiv enthält die vollständigen Wortprotokolle aller Folgen auf Deutsch und Englisch.
 
-Folgen: 72 | Sprachen: Deutsch (Original), Englisch (Übersetzung)
+Folgen: 73 | Sprachen: Deutsch (Original), Englisch (Übersetzung)
 Feed: https://think-ai.podigee.io/feed/mp3
 Podcast: https://think-ai.podigee.io/
 
@@ -14,6 +14,7 @@ Podcast: https://think-ai.podigee.io/
 
 ## Folgen
 
+- [Startklar für 2027](https://thinkdifferentai.de/de/73-startklar-fuer-2027/), 2027-01-02
 - [KI statt Elektroschrott](https://thinkdifferentai.de/de/72-ki-statt-elektroschrott/), 2026-12-26
 - [Kino auf Token](https://thinkdifferentai.de/de/71-kino-auf-token/), 2026-12-19
 - [HandmAIde](https://thinkdifferentai.de/de/70-handmaide/), 2026-12-13
@@ -91,6 +92,7 @@ Podcast: https://think-ai.podigee.io/
 
 Je Folge ein redaktioneller Fachartikel, sachlich und eingeordnet. Das sind eingeordnete Texte, keine Wortprotokolle.
 
+- [Startklar für 2027: Worauf wir uns in diesem Jahr festlegen](https://thinkdifferentai.de/blog/73-startklar-fuer-2027/)
 - [KI statt Elektroschrott: Wie alte Geräte ein zweites Leben bekommen](https://thinkdifferentai.de/blog/72-ki-statt-elektroschrott/)
 - [Kino auf Token: Wie aus einzelnen KI-Clips ein ganzer Film wird](https://thinkdifferentai.de/blog/71-kino-auf-token/)
 - [HandmAIde: Ist etwas weniger wert, wenn es nicht von Hand gemacht ist?](https://thinkdifferentai.de/blog/70-handmaide/)

@@ -1,9 +1,9 @@
 {
   "feedUrl": "https://think-ai.podigee.io/feed/mp3",
   "generatedAt": "",
-  "episodeCount": 72,
-  "availableTranscriptCount": 72,
-  "availableEnglishTranscriptCount": 72,
+  "episodeCount": 73,
+  "availableTranscriptCount": 73,
+  "availableEnglishTranscriptCount": 73,
   "episodes": [
     {
       "index": 1,
@@ -1802,6 +1802,31 @@
         "en": {
           "available": true,
           "path": "transkripte-en/072 - KI statt Elektroschrott.md"
+        }
+      }
+    },
+    {
+      "index": 73,
+      "title": "Startklar für 2027",
+      "published": "Sat, 02 Jan 2027 09:00:00 +0000",
+      "duration": "3042",
+      "pageUrl": "https://think-ai.podigee.io/73-startklar-fuer-2027",
+      "embedUrl": "https://think-ai.podigee.io/73-startklar-fuer-2027/embed?context=external",
+      "imageUrl": "https://images.podigee-cdn.net/0x,sSKt5xw4xxXK1BNWZ5keF3i5JS_aRN_UMyFkXICHE_ik=/https://main.podigee-cdn.net/uploads/u73317/bc9b2ab6-d691-423c-9659-8fef642f8467.jpeg",
+      "audioUrl": "https://audio.podigee-cdn.net/2693336-m-dd911e21cf7e4ea469f38fbbeb336a9f.mp3?source=feed",
+      "description": "KI-Vorhersagen für das neue Jahr: Agenten, Verschlüsselung, Jobs und Geräte\nFrohes neues Jahr! Mark und Jens schauen in der ersten Folge 2027 nach vorn und machen Vorhersagen, die sich am Jahresende überprüfen lassen. Vorher geht der Blick kurz zurück: Vor einem Jahr war Opus 4.5 aktuell, im Dezember 2026 legten die großen Anbieter alle noch einmal nach.\n\nMarks erste Vorhersage betrifft die Verschlüsselung. Was heute im Browser schützt, hat aus seiner Sicht bis Jahresende keinen Bestand mehr, und alle müssen sich mit Updates beschäftigen. Jens erwartet, dass KI die Mathematik umkrempelt und dass Anbieter ihre stärksten Modelle häufiger zurückhalten, aus Sicherheitsgründen und weil sie für den Hausgebrauch zu mächtig sind.\n\nDann wird es praktisch. Mark hat Skydive von OpenAI ein Buch bei Amazon KDP einstellen lassen. Die KI hat sich durch die Formulare geklickt, das Impressum umgeschrieben und einen Schreibfehler auf dem Bildschirm eingekringelt. Jens bleibt beim Einkaufen durch Agenten trotzdem vorsichtig: Höchstens rund fünf Prozent der Käufe sieht er Ende 2027 bei der KI, vor allem mit Blick auf Deutschland. Die eigene Webseite sollte man trotzdem jetzt schon für Agenten vorbereiten.\n\nMit den Zeithorizont-Messungen von METR kommt die Frage auf, was es heißt, wenn aus einem Monat Arbeit mehrere werden. Eine große Welle an Jobverlusten erwartet Jens für 2027 nicht. Mark sieht das Prüfen und Freigeben von KI-Ergebnissen in die Stellenbeschreibungen wandern, denn bei mehr Ergebnissen gibt es auch mehr Fehler zu finden. Und Software as a Service? Bleibt, sagt Jens, weil kaum jemand all seine Software selbst betreiben will.\n\nBeim Thema Geräte sind sich beide einig, dass die einzelne App an Bedeutung verliert. Metas Assistent Muse taucht für viele direkt in WhatsApp auf. Mark sieht darin auch eine Chance für Menschen mit Beeinträchtigungen und ein Problem für Apple. Jens glaubt, dass am Ende gewinnt, wer den besten Harness anbietet, egal auf welcher Hardware.\n\nZum Schluss ein Tipp für freie Tage: Mark lässt GPT-6.3 Astra seinen Stammbaum erforschen und ist im Jahr 1620 angekommen. Jens ergänzt zwei Vorhersagen zu Medizin und Robotern. Die humanoiden Helfer lassen im Haushalt weiter auf sich warten, und wenn sie kommen, räumen wir ihnen erst einmal die Kabel aus dem Weg.\n\nThink Different. Think AI. mit Mark Zimmermann und Jens Scharnetzki.\n\nHören: Apple, Spotify, YouTube, RSS\nhttps://think-ai.podigee.io\n\nTranskripte und Artikel zu allen Folgen\nhttps://thinkdifferentai.de\n\nNeue Folge zuerst im WhatsApp-Kanal\nhttps://whatsapp.com/channel/0029VbDJ4ZlGufIrpquad004\n\nWenn euch die Folge was gebracht hat: einmal bei Apple bewerten. Das entscheidet, ob jemand Neues uns findet.\nhttps://podcasts.apple.com/de/podcast/think-different-think-ai/id1828021699\n\nFeedback und Gäste: über die Show-Seite.",
+      "transcriptAvailable": true,
+      "transcriptPath": "transkripte/073 - Startklar für 2027.md",
+      "englishTranscriptAvailable": true,
+      "englishTranscriptPath": "transkripte-en/073 - Startklar für 2027.md",
+      "transcripts": {
+        "de": {
+          "available": true,
+          "path": "transkripte/073 - Startklar für 2027.md"
+        },
+        "en": {
+          "available": true,
+          "path": "transkripte-en/073 - Startklar für 2027.md"
         }
       }
     }
